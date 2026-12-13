@@ -1,124 +1,307 @@
-# GTPA v2.2.1 — core edition and Part H, the human sector
+# GTPA v2.4 — core edition and Part H, the human sector
 
-**Version 2.2.1, published edition (a correction).** Zenodo concept DOI
-10.5281/zenodo.17636280; version DOI 10.5281/zenodo.23374852. C.
-Valdepeñas. Text of 2026-10-14; published 2026-10-14. It supersedes GTPA
-v2.2 (2026-10-13, 10.5281/zenodo.23352473), which superseded GTPA v2.1
+**Version 2.4, published edition.** Zenodo concept DOI
+10.5281/zenodo.17636280; version DOI 10.5281/zenodo.25166635. C.
+Valdepeñas. Text of 2026-12-13; published 2026-12-13. It supersedes GTPA
+v2.3 (2026-11-09, 10.5281/zenodo.24094416), which superseded GTPA v2.2.1
+(2026-10-14, 10.5281/zenodo.23374852), which superseded GTPA v2.2
+(2026-10-13, 10.5281/zenodo.23352473), which superseded GTPA v2.1
 (2026-10-06, 10.5281/zenodo.23195763), which superseded GTPA v2.0
 (2026-10-05, 10.5281/zenodo.23172305), which superseded GTPA v1.2
 (2025-12-20, 10.5281/zenodo.17994303).
 
-**What changes, and why.** v2.2.1 corrects v2.2. No result changed in
-its hypotheses, conclusion or level (Result H.4, which cites without
-restating what Part H takes from the core, gains two citations in its row
-on Model 4.5), and no statement is added, removed or renumbered. After
-v2.2 was published, an assurance pass by independent AI contexts read
-its record again (see "How it was checked"). It found no false result. It
-confirmed points in the citations, the summaries, some wording, the
-notation table and the typesetting, and these are corrected here, each in
-its place, with the fixes of two reads of the corrections:
+**What changes, and why.** v2.4 gives the interrupt signal of Model 4.7 a
+declared model of what raises it. Model 4.7 lists that signal among the
+declared rules with no theorem and gives it no emitter (that a law responds
+to it is an added hypothesis); Model 4.11 already holds a hidden mode, a
+channel with known levels, a calibrated estimate and the cost and the gain
+of observing. v2.4 adds there two bullets: the value of one more look and
+the threshold at which it pays, and a detector that watches a free channel
+over time, with the law of its alarm, its false alarms, the precision of an
+alarm, what an alarm calls for and the signal the channel must supply.
+Model 4.7 gains one bullet (one sentence) that points to them. v2.4 also
+adds to Part H, after Result H.7, a named paragraph on a brake that is too
+long: in Model H.5 without noise, the length up to which a brake lets the
+agent recover, how it moves along the trajectory and with the plasticity
+rate, and, with the detector above, the probability that a brake begun at
+its alarm does harm. No statement is removed or renumbered, no result of
+v2.3 is withdrawn or changed, and no existing sentence of the text changes
+except the two sentences that list the families of the research notes, one
+in §0.2 and one in §H.0, each reworded to hold the new families (the
+notation tables and the sources gain their entries). The additions are
+named bullets inside existing models, or a named paragraph in Part H, cited
+by their names (for instance "Model 4.11, Detector (b)", where "Look" and
+"Detector" are the short names of the bullets "Addition of v2.4, a look and
+its threshold" and "Addition of v2.4, a detector over time"); they are not
+numbered statements. Every new result holds for its declared model only.
 
-- Citations and levels.
-  - Model 4.5, the prefactor `π` of the mean time spent in the well:
-    v2.2 cited Berglund 2013 for it as a standard fact, but Berglund
-    states the Eyring–Kramers law with `2π`, for a stop past the saddle.
-    The `π` form comes from the closed formula by Laplace's method (the
-    maximum of `J` on `[q*, q_s]` is at the end point, so half a Gaussian
-    counts); it is now `PROVED` in the note (AB-5 (c)) · level 3, and
-    Berglund 2013, eqs. (1.8) and (3.15), is cited for the `2π` form.
-  - References, Berglund 2013: they now say what was checked (its
-    bibliographic record on 2026-10-13; eqs. (1.8) and (3.15) against its
-    arXiv version on 2026-10-14).
-  - Model 4.11, the fixed-subspace variant: its heading cites IAC-1 to
-    IAC-3, as Model 4.6 and the References do (v2.2: IAC-2, IAC-3).
-  - Model 4.6, composed self-models: the two-worlds sentence now gives
-    level 3 for general `N` (AC-9 (a)–(c), as the adjudication read it),
-    and it states the separating record for `N = 2, 3`, where it was
-    checked (level 2); v2.2 gave no level for general `N`.
-- Summaries.
-  - This header's description of v2.2 (below) and the version note: the
-    wells result holds in a declared one-dimensional gradient well with
-    constant noise, and without noise the least effort to leave is
-    approached but not attained (v2.2 said "a well of the base").
-  - This header's description of v2.2 (below): v2.1 had collectives
-    through coherent intents (CT-09 to CT-11) as well as through a joint
-    landscape (v2.2 said "only through a joint landscape").
-  - This header's description of v2.2 (below): three formulas of v2.1's
-    PDF were set wrongly, counted by formula as elsewhere (v2.2's header
-    counted four here).
-  - The version note: each statement carries its hypotheses and a status,
-    and each result its check level (v2.2 gave every statement a level;
-    definitions and models carry none).
-  - Model 4.5, the well bullet: it opens on "a declared well" (v2.2: "a
-    well").
-- Wording that could be misread.
-  - Model 4.5, the bullet without noise: the infimum `4λ_effort ΔJ` is
-    over all paths of all durations together (v2.2: "over paths of every
-    duration", which could be read as at each fixed duration).
-  - Model 4.5: U-13 (b)'s hypotheses fail because an equilibrium, `q_s`,
-    is on `∂D` and because `D` is unbounded (v2.2 named only the first).
-  - Model 4.6, two phases: the third phase is a continuous function of
-    time, as in the note.
-  - Model 4.11, its head: it declares its target and two levels of
-    information on top of Definition 2.4 and adds no definition or result
-    to §§1–3 (v2.2: "It adds to Definition 2.4 a target" and "it is not
-    part of the core", against the reading rule that the core is §0–§5).
-  - Model 4.11, the Scope: `φ` and the gain `g` are written out for a
-    fixed subspace and for no restriction.
-  - Model 4.11, information over time: the window values are summed
-    without the letter `k`, which names the action dimension, and
-    `½e^{−ϱt/8}` is called half the Bhattacharyya coefficient (v2.2
-    called it the coefficient).
-  - Part H, Result H.4's row on Model 4.5 and Annex H-A row H-26: without
-    noise, leaving a well needs added control, at effort at least
-    `4λ_effort ΔJ` on the declared well of Model 4.5 (in the Result H.4
-    row); with noise, the first-order base leaves that well without
-    control (v2.2 gave only the first half, without the effort). Part H's
-    lists of note IDs now include AB-.
-- The notation table (§0.3).
-  - The Model 4.5 row: `q_s` is the barrier top, a strict local maximum
-    of `J` that the text calls the saddle as the metastability literature
-    does, not a saddle in U-12 (c)'s sense.
-  - The Model 4.11 row: Part H's action gain `g`, `S₁`, `S₂`, the
-    proof-local `χ` of Result H.14 and the dimension `p` of Model H.10,
-    and Model 4.5's length scale `ℓ`, are named as other objects; the
-    notations of the research notes are given note by note, with those
-    v2.2 left out, among them the opposite sign of `D` in IAC- and CCI-,
-    which is immaterial in the variants and the Scope.
-  - The `τ` row: Part H's time change `τ(t)` is named as another object.
-- Typesetting.
-  - `RESEARCH-NOTES-v2.2.1.pdf`: the display of `u_ind` and `u_common`,
-    and `AL_F` in a table, are set as mathematics (v2.2: code font), and
-    the matrix sizes print `×` (v2.2: an italic x).
-  - `BLOCK-C-OBJECTS.pdf`: one displayed equation is set as mathematics
-    (v2.1's PDF: code font).
-  - The three PDFs built for this record: each bookmark lands on its
-    heading's page (five landed a page early in v2.2's two built PDFs,
-    and two in v2.1's `BLOCK-C-OBJECTS.pdf`); the two block PDFs copied
-    from v2.1 keep eight such bookmarks.
-- The deposited notes. Their cover, §0.2, the References and "Proofs"
-  below say that the copies are as the adjudication read them, that one
-  note also omits a closing remark on internal use, and that their status
-  lines, levels and what they say GTPA contains predate the adjudication,
-  so this text governs where it differs. In acoplamiento-entre-dos, a pointer to an essay now names it
-  and says that it is unpublished. Nothing else in the copies changes.
-- Two quotations in `BLOCK-C-OBJECTS`. In the question quoted in §3.10
-  (EG-09.5), "[the author]" replaces the author's first name, a marked
-  editorial substitution, and its opening record no longer quotes the
-  words of a go-ahead; its status block records both, and its PDF is
-  rebuilt.
+Additions, by place:
 
-Two points the pass confirmed in deposited files are left as published:
-a local folder name in a comment of the Lean file, which stays byte for
-byte v2.1's, and the shortened condition in the summary sentence of
-informacion-y-accion-colectiva, whose exact form is in AC-5 (b) of
-automodelo-colectivo, also deposited, and in Model 4.6.
+- Model 4.11, before the Scope bullet, "Addition of v2.4, a look and its
+  threshold". The mode `χ ∈ {−1, 1}` is fixed and hidden; a look is one more
+  observation, a sign `Y_L = χW_L` read with a known reliability `ζ` and a
+  certain cost `c`. `DECLARED`.
+  - (a) The gain of a look, given what is known, is
+    `g(m, ζ) = (κ_F/8) ζ²(1 − m²)²/(1 − ζ²m²)`, where `m` is the estimate
+    `2p − 1`: largest at `m = 0`, zero for a blind look and when the
+    estimate is already certain, falling as `|m|` grows and rising with
+    `|ζ|` (strictly when `κ_F > 0`; with `κ_F = 0` the gain is zero).
+    `PROVED` here · level 3 (recomputed by machine and read by an
+    independent AI context on 2026-10-30; by exact enumeration again on
+    2026-12-13).
+  - (b) The threshold: looking beats acting on what is known exactly when
+    `g > c`, that is when `ĝ > c` and `m² < x_b(ζ, c)`, with `x_b` the
+    smaller root of a convex quadratic, and `m_b = x_b^{1/2}`. `PROVED`
+    here · level 3 (same sources; the worked example exactly, 2026-12-13).
+- Model 4.11, before the Scope bullet, "Addition of v2.4, a detector over
+  time". The mode is fixed with a prior `p₀`; a free channel
+  `dY_d = ½ϱ_d^{1/2}χ dt + dW_d` has the log-odds `Λ_t`; the alarm is the
+  first time `Λ_t` reaches a declared level `Λ*` (at distance `d` below
+  `Λ₀`) within a declared horizon `T`. `DECLARED`.
+  - (a) The law of the alarm time given `χ = −1`: inverse Gaussian, with
+    the cdf `IG(ϱ_dT; d)`. `STANDARD_FACT` · level 3 for the law (UA-1; the
+    cdf, mean, variance and identification recomputed by machine, level 2,
+    2026-12-13).
+  - (b) The false alarm: `P(τ_Λ ≤ T | χ = 1) = e^{−d} IG(ϱ_dT; d)`, so
+    `e^{−d}` for `T = ∞`, and the delay of an alarm has the same law under
+    both modes. `PROVED` here · level 3 for `e^{−d}` and the delay under
+    `χ = −1` at `T = ∞`; level 2 for a finite `T` and for the delay under
+    `χ = 1`.
+  - (c) The alarm and its precision: `P(χ = 1 | alarm) = p*`, the
+    probability that the level `Λ*` stands for, whatever `T` and `ϱ_d`
+    (with a calibrated prior). `PROVED` here · level 3 for `T = ∞`, level 2
+    for a finite `T`.
+  - (d) What an alarm calls for: a look pays at the alarm exactly when
+    `d_b < d < Λ₀ + Λ_b`; the model does not fix `Λ*`, and the level used is
+    declared. `PROVED` here · level 3 for `T = ∞`, level 2 for a finite `T`;
+    the declaration of `Λ*`, `DECLARED`.
+  - (e) The range: for a declared deadline `T` and a declared required
+    detection `h`, the channel must supply `ϱ_dT ≥ IG⁻¹(h; d)`, a bound that
+    grows with `d`. `PROVED` here · level 2.
+  - (f) The bridge to Model 4.7: that the interrupt signal is the alarm is
+    a declared substitution (`DECLARED`), not a derivation; it fails when
+    the value of running depends on the mode, shown by an identity and one
+    example (`PROVED` here · level 2).
+  - An example with numbers (`p₀ = 0.95`, the look of the previous bullet,
+    the frontier level) and a closing paragraph: no unit or time scale is
+    declared, and nothing says that any person, organism or system has such
+    a detector.
+- Model 4.7, after the bullet on the declared rules with no theorem, one
+  bullet: the alarm of that detector is a declared model of what raises the
+  interrupt signal of Ax 11.3. `DECLARED`. No word of the existing bullets
+  changes; that a law responds to the signal stays the added hypothesis.
+- §0.2 (the families MM- and CX- of the research notes), §0.3 (a row of
+  notation for the new local symbols) and the References (the two notes,
+  each with the commit at which its adjudication read it, not deposited: no
+  result rests on a note alone).
+
+- Part H, after Result H.7 (after the paragraph "A brake or a low
+  authority"), a named paragraph, "A brake that is too long" (`Result H.7,
+  Brake too long (a)-(g)`), not a numbered statement. In Model H.5 without
+  noise, with one coordinate, `a > 0`, the slice `𝒞 = 0`, one fixed brake
+  of length `T` and a start in the recovery set `ℛ`: `DECLARED`.
+  - (a) Two invariants: along the action `ϖ` is constant, along the brake
+    `r − ϖ` is constant. `PROVED` here · level 2.
+  - (b) Without a brake, the start recovers if and only if it is in `ℛ`; the
+    rate, the edge and the collapse outside are given. `PROVED` here · level
+    2.
+  - (c) The safe brake: a brake of length `T` is safe if and only if
+    `T ≤ T_rec`, in closed form, and `T_rec < T*`, the `T*` of the proof of
+    Result H.7 (c). `PROVED` here · level 2.
+  - (d) Along the trajectory: `T_rec(t)` is continuous and strictly
+    increasing in the time `t` at which the brake starts, and the least
+    safe start `t_crit(T)` is given. `PROVED` here · level 2.
+  - (e) With the detector of Model 4.11 (Addition of v2.4, a detector over
+    time): `P(harm) = Ξ(t_crit(T))`, falling strictly with `d` if
+    `T > T_rec(0)` and `0` if `T ≤ T_rec(0)`, and the longest `T` for a
+    declared level of harm. `PROVED` here, given the declaration, level 2;
+    that the alarm time is independent of `T` and of the state of the motion
+    is `DECLARED`.
+  - (f) Reading the plasticity rate `γ̄` from the record on the slice, and
+    its units. `PROVED` here · level 2.
+  - (g) `T_rec` and `T*` fall strictly with `γ̄`. `PROVED` here · level 2.
+  - An example with numbers and a closing paragraph: `DECLARED` for the
+    numbers, each with its statement at level 2. Definition 10.3's "no
+    safety guarantee is proved" stays; (c) says only when the brake is
+    harmless in the model. With noise, none of these results is claimed.
+    Nothing says that any person, organism or system brakes or has a
+    detector.
+  - No result is at level 3 and none is at level 1. Result H.7 and Result
+    H.8 do not change by a word, and nothing is renumbered.
+- §H.0 (the list of note families gains CX-, one sentence reworded to hold
+  it), the Notation of Part H (one sentence for the local symbols of the
+  paragraph) and the Sources read of Part H (the note, with the commit at
+  which its adjudication read it, not deposited: its proofs are written in
+  the paragraph).
+
+**What v2.3 added** (2026-11-09), as v2.3's header described it, with the corrections it made.
+
+v2.3 adds exact results on declared objects
+from four adoptions, each adjudicated result by result before it entered
+(see "How it was checked"); it corrects five errata of v2.2.1 and one in
+Model 4.7; and it moves four statements, or parts of them, to level 1. No
+statement is removed or renumbered, and no result of v2.2.1 is withdrawn:
+the errata write out hypotheses that the proofs already used, or correct a
+count. Two statements are numbered anew, Definition 2.10 and Result 2.11,
+after the last of §2; the other additions are named paragraphs or bullets
+inside or after existing statements, cited by their names (for instance
+"Model 4.10, Reserve and inflow (d)").
+
+Additions, by place:
+
+- §2, the two rules of action. v2.2.1 said that the agent acts "by one
+  control law". The core's action is still the control law `u*` of
+  Result 2.5, but Model 4.7 and the models of Part H run another rule, the
+  one-step update of CT-12. It is now named and related to the control law.
+  - Definition 2.10 (The myopic rule): the action that minimizes the effort
+    plus `βτ_m` times the rate of a declared seen error `E_model`,
+    `u_my = −(βτ_m/λ_effort)Bᵀ∇_qE_model`, with a declared time `τ_m`.
+    `DECLARED`; its minimizer `PROVED` · level 2.
+  - Result 2.11 (The two one-step rules). (a) With `G_reg ≻ 0`, the
+    myopic rule is the control law for one demand, built from the rule
+    itself; this does not single it out, since every action that spends
+    nothing where the action has no effect is the control law for some
+    demand. (b)
+    With the demand that gives the two objectives the same linear term, the
+    myopic rule takes a gradient step where the control law takes the
+    Newton step, so the control law acts less; in Model 4.7 with
+    `G_reg = βτ_m` and `F_req = −∂_xE_model`, `u* = u_my/(1 + k)`, and one
+    start can recover under one rule and collapse under the other. (a) and
+    (b) `PROVED` · level 2. (c) Which rule runs is declared by each model;
+    (d) a rule that looks beyond one step is another object. (c), (d)
+    `DECLARED`.
+  - The opening paragraph, Definition 2.1 and the note after Result 2.5
+    say which rule runs where; Result 2.8 charges the acting side of the
+    switch with the action of the declared rule (with the myopic rule,
+    `c_act` also carries `β`); its status and level do not change.
+- §2, after Definition 2.4, "One step in one dimension": with quadratic
+  effort the best action closes the share `G_reg/(G_reg + λ_effort)` of the
+  gap, whatever its size (a); with effort paid by its size it is zero in a
+  dead zone and above it closes all of the gap but a fixed length (b); and
+  Model 4.7's myopic action is the limit of (a) over a vanishing step of
+  its territory (c). Each `PROVED` · level 2.
+- §2, after the note that follows Result 2.5, two paragraphs: "Three ways
+  to a near-zero action" (a high effort weight, a low weight on the gap, a
+  small demand seen: the action does not tell them apart, the cost left and
+  the action after the weight returns do), `PROVED` · level 2; and "A part
+  of the demand the action does not reach" (a part out of the action's
+  reach that the weight mixes with what it reaches moves the action, and
+  the error in the unreached part stays), `PROVED` · level 2.
+- Model 4.4, "First order, for comparison": in a first-order model with
+  effort paid by its size, a pulse and a constant rate tie when the base
+  does not move (i), and otherwise the infimum of the cost is approached by
+  pushing at the start or at the end (ii), level 2; an action that changes
+  sign costs more than one that does not, so there is no braking (iii), and
+  no admissible action attains the infimum of (ii), level 4 (the general
+  argument written only; its random cases checked by machine, level 2); a
+  reading of the three-phase shape, `DECLARED`.
+- Model 4.5, "Threshold by accumulation": with a constant drift `v` and no
+  well, the time to a threshold `q_th` has the inverse Gaussian law and the
+  mean `q_th/v` whatever the noise (a, `STANDARD_FACT` · level 3, its mean
+  and variance recomputed by machine, level 2); a lens that sees the drift
+  as `sv`, `0 < s < 1`, expects the crossing `1/s` times later (b,
+  `PROVED` · level 2); with a leak at a rate `k` (local to this bullet,
+  U-15's `k`), a threshold above the level `v/k` that the noiseless
+  motion approaches is not reached without noise (level 2) and is
+  reached with it, at a mean that depends on the noise (c,
+  `STANDARD_FACT` · level 3, its two values level 2).
+- Model 4.7, a last bullet on the time `τ_m` of the myopic step (the
+  correction below).
+- Model 4.10, two bullets on the Budget. "Reserve and inflow": persistence
+  holds exactly when the initial reserve exceeds the largest cumulative
+  deficit, which the net deficit bounds from below only (a, c); a dry
+  stretch asks for its whole spending on entry (b); with constant rates and
+  `c > ι` the reserve lasts `b_0/(c − ι)` and over an infinite horizon only
+  the rate
+  counts (d); inflow that comes after the first time of the largest deficit
+  saves no reserve on that horizon (e); with a constant spending, the
+  uniform inflow of a given mean needs the least reserve (f); the reserve
+  depends on inflow and spending only through their difference (g); and,
+  since over a dry stretch only the reserve counts and over an infinite
+  horizon only the rate, neither the rule of inflow nor that of spending
+  dominates the other (h; that last clause is a reading). "Feedback inflow": a
+  declared linear feedback of the inflow on itself (a), the exact threshold
+  between collapse and growth (b), one way to obtain it (c), the comparison
+  with a fixed inflow (d) and a dry stretch first (e). Levels as stated in
+  each item: 2 where the decisive calculation was redone by machine, 3 for
+  (a), 4 where the step is written only; for a general spending, the first
+  sentence of Reserve and inflow (b) is at level 4 and, for a constant one,
+  at level 2. The proofs of Reserve and inflow (e) and of Feedback inflow
+  (b) to (e) are in the research note, deposited with this record (see
+  "Proofs").
+- Part H. A sentence in Model H.9: moving spending between the three parts
+  with the total fixed leaves Model 4.10's reserve unchanged, `PROVED` ·
+  level 2. A paragraph after Result H.7, "A brake or a low authority": the
+  action does not tell a brake from a low authority, the release and the
+  ratio `E_model/E_base` do; the step · level 4, the illustration · level 2.
+  A paragraph after Result H.11: its fixed gain is a third rule, the myopic
+  rule at one authority, which reads the territory's rate, `PROVED` ·
+  level 2. Result H.4 gains a row for Definition 2.10 and Result 2.11, and
+  its row on Definition 2.4 and Results 2.5, 2.6 says "the control law"
+  where v2.2.1 said "one control law"; the policy row of Σ_H and Model H.5
+  name the myopic rule, and §H.0 cites Definition 2.10 for the time `τ_m`.
+- §0.2 (and, for ML- and FA-, §H.0), §0.3 and the References: the
+  families ML-, FA- and UA- of the research notes; notation rows for the
+  new symbols, and the rows of `β`, `u` and `τ` extended; Wald 1944 and
+  Chhikara–Folks 1989; the three
+  notes, each with the commit at which its adjudication read it, and the
+  file of this record that holds the copy of motivacion-y-liquidez,
+  `RESEARCH-NOTES-v2.3.pdf`, which the opening paragraph also names.
+
+Corrections:
+
+- Model 4.7 and CT-12 (`BLOCK-C-THEOREMS`). v2.2.1 wrote
+  `k := β/λ_effort`, one `β` in two places: in the running cost it weighs
+  the seen error per unit time, and in the myopic step it weighs its rate;
+  the two differ by a unit of time. The step now weighs the rate with
+  `βτ_m`, and `k := βτ_m/λ_effort`, with `τ_m` equal to one unit of time in
+  Model 4.7, CT-12 and Part H: `k` is the same number, and no number of
+  CT-12, CT-13 or Part H changes. With `τ_m`, a change of time unit maps `k`
+  as a rate, as Part H's equivalence row says. Part H's notation, that row
+  and the instances given for Conjecture H.13 and in Result H.14 write `k`
+  so.
+- Result 3.3 (g), a uniform paired speed-up only rescales time: it now
+  states `A = 0`, which its proof (B-11 (g)) uses; with a circulating part
+  the faster arm is not the base at a rescaled time.
+- Model 4.2, the warning case: it now gives the data of CT-03 (`d = 1`,
+  `G_model = M_cog = 1`, `μ = 1`, `y* = 0`); with `G_model = 4` the same
+  margin gives one minimizer, not two.
+- Model 4.6, the bullet on full coherence: the probability `0` or `1` of
+  full correction holds when the space of the intents has dimension at
+  least 2, as CT-10 (e) states; in dimension 1, with a symmetric density,
+  full coherence gives `½`.
+- Result 1.4, the row of U-11: the correction `εG'` of the limit holds with
+  the noise paired to the coefficient (`σ² = 2εγ`), as U-11 (c) states.
+- Part H, after the table of Σ_H: five rows are `OPEN`, not four (the
+  boundary row: a person's boundary is not declared).
+
+Level 1. Result 2.7 (holding a point), the holding cost of Model 4.1's
+first bullet, the first clause of Model 4.3's frequency response (the
+modulus of the ratio of B-08 (a), in the closed form that B-08 (a)
+derives; that step stays at level 2) and the noiseless bound of
+Model 4.5, `λ_effort ∫|u|² ≥ 4λ_effort ΔJ` for `C¹` paths, are formally
+checked in Lean (`GtpaHoldResonanceWell.lean`, deposited with this
+record); the rest of
+those statements keeps its level (see "How it was checked"). Result 2.7
+now says that the cost is zero at `u = 0`, as the Lean theorem assumes and
+its last sentence used. Result H.4's rows on Result 2.7 and Model 4.5 cite
+this level 1.
+
+**What v2.2.1 corrected** (2026-10-14). v2.2.1 was a correction of v2.2,
+with no result changed in its hypotheses, conclusion or level and no
+statement added, removed or renumbered: an assurance pass of the published
+v2.2 by independent AI contexts confirmed points in the citations (among
+them, the prefactor `π` of the mean time spent in a well of Model 4.5,
+`PROVED` in the note by Laplace's method, with Berglund 2013 cited for the
+`2π` form past the saddle), the summaries, some wording, the notation table
+and the typesetting, and v2.2.1 corrected them in place. Result H.4 gained
+two citations in its row on Model 4.5.
 
 **What v2.2 added** (2026-10-13), as v2.2's header described it, with the
-corrections above. v2.2 is a focused edition. It adds a few exact results
-on declared models to four worked models of §4, under three themes, and
-it fixes two omissions. Each addition comes from a research note and was
-adjudicated result by result before it entered.
+corrections of v2.2.1. v2.2 is a focused edition. It adds a few exact
+results on declared models to four worked models of §4, under three
+themes, and it fixes two omissions. Each addition comes from a research
+note and was adjudicated result by result before it entered.
 
 - Information and action (Model 4.11, the value of calibrated
   information). v2.1 left out a restricted action, a random action coupling
@@ -163,16 +346,13 @@ adjudicated result by result before it entered.
   text uses, among them the VIDA note that §4 cites and v2.1 did not list,
   and five more cited works.
 
-No result of v2.1 changed. Of its declarations, only the Scope bullet of
-Model 4.11 is rewritten, for its variants, §0.2's status rule and the
-opening paragraph now say that some proofs are in research notes, which
-are deposited with this record, §0.1 and Definition H.1 name Part H as
-added in v2.1, and two rows of Definition H.3 gain their pointers; §0.3
-gains rows for the new
-symbols and extends its rows on Model 4.11 and on `τ`. Three formulas that
-the PDF of v2.1 set wrongly (`M_d ÿ = −∇V_eff − Γ_d ẏ` in Model 4.2,
-`B_i u_i` in Model 4.6, `F_{req,i}` in Model 4.11's first bullet) are now
-written so that the PDF sets them as intended; they do not change. Every
+No result of v2.1 changed in v2.2. Of its declarations, only the Scope
+bullet of Model 4.11 is rewritten, for its variants, §0.2's status rule
+and the opening paragraph now say that some proofs are in research notes,
+which are deposited with the records of v2.2, v2.2.1 and, for the note
+added in v2.3, this one, §0.1 and Definition H.1 name Part H as added in
+v2.1, and two rows of Definition H.3 gain their pointers; §0.3 gains rows
+for the new symbols and extends its rows on Model 4.11 and on `τ`. Every
 new result holds for its declared model only.
 
 **Base.** The base motion is that of UFD v2.0 (2026-10-05,
@@ -197,9 +377,204 @@ read by an independent AI context; (4) written only. Every cited result
 carries its level (§0.2, §H.0). The text was drafted by AI systems
 (Claude, by Anthropic) working for the author; the first form of
 Model 4.11 and the two short additions in §2 were adapted by the theory
-lead from research notes produced by Codex, and the additions of v2.2 were
+lead from research notes produced by Codex, the additions of v2.2 were
 written for the theory lead from research notes produced by Codex and by
-Claude.
+Claude, and those of v2.3 by Claude workflow agents for the theory lead,
+from three research notes and, for the two rules, from the text of v2.2.1.
+
+The additions of v2.3. Each adoption passed four gates, each run by a
+different AI context of the same provider: its own text (P1); an
+independent read of the delta (P2), whose findings were checked against the
+source and applied (for motivacion-y-liquidez, its fixes; for the two
+rules, 24 findings, 22 applied and 2 in part, with the reason; for
+forma-de-la-mejor-accion, 17, all applied; for umbral-por-acumulacion, 12,
+all applied); a notation pass against the notation tables of UFD, of the
+core and of Part H, and against the texts that cite them (P3); and an adjudication result by result by a context that wrote none of
+the earlier gates and did not read their scripts (P4), which read every
+proof, recomputed the decisive calculations with its own scripts and could
+admit a statement at the level proposed or below, never above. The
+adjudications admitted every statement and rejected none:
+
+- motivacion-y-liquidez (Model 4.10 and Model H.9; P4 on 2026-11-02): 18 of
+  18 admitted, 54 machine checks in agreement; one lowered in part, the
+  first sentence of Reserve and inflow (b), at level 4 for a general
+  spending and level 2 for a constant one;
+- the two rules (Definition 2.10, Result 2.11, Result 2.8, Model 4.7, CT-12
+  and Part H; P4 on 2026-11-08): 15 of 15 admitted at the level proposed, 66
+  machine checks in agreement (the identities of Result 2.11 (a) and (b)
+  also with matrices of symbolic entries); one fix asked and applied (the
+  sentence of Result 2.8 on `β`);
+- forma-de-la-mejor-accion (§2, Model 4.4 and Part H; P4 on 2026-11-08):
+  12 of 12 admitted, 24 machine checks in agreement; one lowered, First
+  order (iii) of Model 4.4, from level 2 to level 4, since it has no
+  calculation to redo (its cases stay at level 2), and one sentence of the
+  paragraph after Result H.7 corrected;
+- umbral-por-acumulacion (Model 4.5; P4 on 2026-11-08): 8 of 8 admitted at
+  the level proposed, 20 machine checks in agreement; two dates of level 2
+  completed with that of P4.
+
+The decisive calculations of each addition were recomputed by machine on
+the dates the text states, symbolically, in exact arithmetic or
+numerically; random cases check a statement and do not raise a general
+argument above level 4. The errata were found by the theory lead's own
+review of v2.2.1 (2026-10-26: each statement of the core and of Part H
+redone before reading its proof, about 70 symbolic, exact and numeric
+checks, no false result), by a reading of the architecture (2026-11-02,
+the count of `OPEN` rows) and by a pass of the core against UFD
+(2026-11-07, the row of U-11); each was checked by machine when this text
+was prepared. The v2.3 text as a whole, with this header, was not read
+again by an independent context before it was assembled. After it was
+assembled, two more independent AI contexts of the same provider read the
+v2.3 delta and this copy (2026-11-09): a mathematics read, which
+recomputed the decisive steps with its own scripts and compiled the new
+Lean file again (three real errors, thirteen minor points), and a
+publication read (four real errors, thirteen minor points); one real error
+was found by both. The six real errors are fixed: two summaries in this
+header that left out a hypothesis of the text (Result 2.11, the threshold
+of Model 4.5), a pointer of Part H to its instances, the build of
+`BLOCK-C-THEOREMS.pdf`, which had stopped on a character of its status
+block, the same line's "in preparation", and a research-internal file.
+All the minor points but one are applied; the header of the new Lean file
+is left as it was compiled. No fix changes a result in its conclusion or
+level; two write out a hypothesis that the statement used (Result 2.7, a
+cost zero at `u = 0`; the instance in Model 4.7's last bullet, with `s` and
+`θ` held). These fixes were re-read once by one more independent AI
+context of the same provider (2026-11-09), which recomputed their decisive
+steps with its own scripts. It found one real error, in a
+research-internal file outside this record, now resolved, and eight minor
+points, among them two summaries in this header that left out a
+hypothesis or a qualification of the text (Result 2.11 (a), the level 1
+of Model 4.3); all eight are applied, and this copy was assembled again.
+
+These fixes and the theory lead's decisions of 2026-11-09 (the gloss of
+`E_model` in §0.3, the wording of the Model 4.6 erratum and the setting of
+two subscripts) were checked once more by two more independent AI contexts
+of the same provider (2026-11-09). They found seven real errors, all in
+research-internal files outside this record, which are fixed, and
+seventeen minor points, two of them the same as real errors. Sixteen are
+applied, among them the bullet on Model 4.6 in the list of corrections
+above, which now says that in dimension 1 it is full coherence that gives
+`½`; one, the name "perceived error" that Definition 2.10 also gives to
+CT-12's `ê = sx`, was left to the theory lead. One more independent AI
+context checked these last fixes (2026-11-09) and found no real error and
+six minor points, all in research-internal files. The theory lead applied
+them and settled the name: §0.3 now says that `E_model` is the cost put on
+the perceived error `ê`, the name Part H's Σ_H also gives it. These last
+edits are checked by machine only.
+
+The additions of v2.4 (the detector). The addition passed the same four
+gates, each run by a different AI context of the same provider: its own text
+(P1); an independent read of the delta (P2), whose seven findings were
+checked against the sources and applied; a notation pass against the
+notation tables of UFD, of the core and of Part H (P3), which renamed five
+local symbols that clashed with them or with the Reino; and an adjudication
+result by result (P4, 2026-12-13) by a context that wrote none of the
+earlier gates and did not read their scripts, which read every proof,
+recomputed the decisive calculations with its own scripts (46 machine
+checks in agreement, and 143 of 143 checks of the citations) and could
+admit a statement at the level proposed or below, never above. It admitted
+13 of 13, rejected none, and neither raised nor lowered any; five of them
+entered with an exact fix of wording, none of which changes a formula: the
+strict statements of Look (a) take `κ_F > 0`; Detector (d) takes `c > 0`
+and says that the model does not fix `Λ*`; Detector (e) says that the
+deadline `T` and the required detection `h` are declared and gives the
+strictness of the bound in `d` by the strong Markov property; Detector (f)
+says that `ν_sh` is a number, as in CT-14, and rounds `p_int` to `0.335`;
+and the example says that the frontier level is taken only to have
+numbers. The decisive calculations of the addition were recomputed by
+machine on 2026-12-13. The level 3 of Detector (b), (c) and (d) is that of
+the source note for `T = ∞`; the paths with a finite `T` and the delay
+under `χ = 1`, which the second note derives, stay at level 2, since that
+note was not read by an independent context before.
+
+The addition of v2.4 to Part H (the brake). The paragraph "A brake that is
+too long" passed the same four gates, each run by a different AI context of
+the same provider: its own text (P1); an independent read of the delta (P2),
+whose findings were checked against the sources and applied; a notation pass
+(P3), which renamed local symbols that clashed with those of the core, of
+Part H and of the Reino; and an adjudication result by result (P4,
+2026-12-13) by a context that wrote none of the earlier gates and did not
+read their scripts, which read every proof, recomputed the decisive
+calculations with its own scripts (86 machine checks in agreement, and 59 of
+59 checks of the citations) and could admit a statement at the level
+proposed or below, never above. It admitted 14 of 14, rejected none, and
+neither raised nor lowered any; three entered with an exact fix of wording,
+none of which changes a formula or a number of the example: in (e), `P(harm)`
+falls strictly with `d` only if `T > T_rec(0)` and is `0` otherwise; in the
+proof of (d), the step `r_+ > ϖ_0`; and in the closing paragraph, "none of
+these results is claimed" with noise, where the text had said that none
+holds. No result is at level 3: the research note was not read by an
+independent context before, and the level the adjudication supports is the
+recomputation, level 2. The independence of the alarm time from the length
+of the brake is `DECLARED`, and the paragraph takes it from the detector, not
+from a proof that the detector is the monitor of Definition 10.3, whose "no
+safety guarantee is proved" stays.
+
+The v2.4 text as a whole (2026-12-13). After it was assembled, two more
+independent AI contexts of the same provider read it and its package. A
+mathematics and wording read checked every changed sentence of the core and
+of Part H against the texts of the two additions and their adjudications, and
+recomputed the decisive steps with its own scripts, written without reading
+those of the gates: it found no real error in the admitted text or in the
+numbers, and five minor points. A publication read checked the package
+against the living texts, this header, the note and the metadata, the byte
+copies, the PDFs and the records of the adoptions: it found five real errors,
+none in the admitted text, and four minor points. The nine minor points are
+eight distinct ones: the sentences that list the families were raised by both
+reads (and the slots still open when they were read repeat a real error of
+the publication read). The five real errors are fixed: this header, the note
+and the metadata said that v2.3 had said that the interrupt signal has no
+emitter and no law that answers it (v2.3 listed it among the declared rules
+with no theorem); the note and the metadata said that none of the eight fixes
+of wording changes a number, when one corrects a rounded figure (`0.336` to
+`0.335`); the slot of this paragraph and the missing clear test were open;
+and two research-internal records of the adoptions still said what an earlier
+state of the notation was. Of the eight, six are applied (the short names of
+the two bullets of Model 4.11 in the pointers; the two sentences that list
+the families, in this header, the note and the metadata; Part H's block,
+which had lost the wording of v2.3's block on where the myopic rule is named
+and where `k` is written, now as v2.3 published it with the v2.4 sentence
+added; the sentence on the base motion of UFD v2.0 in the note; the
+research-internal list of stale phrases; and the open slots), and two are
+left as they were: the wording of the head of the brake, which no one is
+misled by and which belongs to the admitted text, and the local path in the
+headers of the two Lean files, byte for byte v2.3's. No fix changes a word of
+what the adjudications admitted, a result in its conclusion or level, a
+formula or a number, and no level is raised. These fixes were then read again
+by one more independent AI context of the same provider, which found no real
+error and five minor points. A final check by two more independent contexts
+followed: one recomputed with its own scripts every number, closed form and
+inequality of the additions and checked each status and level against the
+records of the gates, and one re-checked the package (the assembler's test,
+the text checks, the md5 list, the byte copies, the metadata, the privacy and
+physics scans, the guards); neither found a real error. Their minor points
+were applied (the wording of this header and of the clear test, Part H's
+block sentence restored as v2.3 published it, the counts), and those edits
+were read again by independent contexts twice: the first found one count in
+this paragraph that did not add up, now fixed; the second found no real
+error.
+
+Lean. Since v2.0, the core of Result 2.5 (`Z ⪰ λ_effort I` and its
+invertibility whatever the rank of `B`, the unique minimizer with its
+quadratic expansion, and `⟨v, u*⟩ = 0` on `ker B`) is formally checked in
+Lean (level 1; `GtpaControlLaw.lean`, deposited with this record): 18
+theorems, no `sorry`, only Lean's standard axioms, compiled again by an
+independent context (PASS); the gradient and Newton forms and the bound on
+`|u*|` stay at level 2. Since v2.3, `GtpaHoldResonanceWell.lean`, also
+deposited with this record, checks four more: Result 2.7, whole; the
+holding cost of Model 4.1's first bullet (its condition `HGH = 2kI` stays
+at level 2); the modulus of the ratio of the input to the response of the
+rate in Model 4.3's frequency response, in the closed form that B-08 (a)
+derives (that step stays at level 2), which is at least the coefficient
+of the first derivative, equal to it exactly at the mode's own frequency,
+and zero there exactly when that coefficient is (B-08 (a); the rest of
+that bullet stays at level 2); and the
+noiseless bound of Model 4.5 for `C¹` paths, which the file proves for every
+path and every landscape with a continuous derivative, not only on the
+declared well (the infimum stays at level 2). Its 13 theorems were compiled
+on 2026-10-26 and again, for this text, on 2026-11-09 (Lean
+v4.32.0-rc1, mathlib 360da6fa): no errors, no `sorry`, each depending only
+on Lean's standard axioms (`propext`, `Classical.choice`, `Quot.sound`).
 
 The core, as in v2.1: the decisive calculations in UFD and in the cited
 block files were recomputed by machine on 2026-09-26 with 0
@@ -212,101 +587,35 @@ times by independent AI contexts of the same provider: the text and its
 declarations (2026-09-26: three real errors, fixed; eight minor points,
 applied), the additions of 2026-10-05 (one real error, fixed; five minor
 points, applied) and the v2.0 publication copy (release read of
-2026-10-05: one real error, fixed; seven minor points, applied). Since
-v2.0, the core of Result 2.5 (`Z ⪰ λ_effort I` and its invertibility
-whatever the rank of `B`, the unique minimizer with its quadratic
-expansion, and `⟨v, u*⟩ = 0` on `ker B`) is formally checked in Lean
-(level 1; `GtpaControlLaw.lean`, deposited with this record): 18 theorems,
-no `sorry`, only Lean's standard axioms, compiled again by an independent
-context (PASS). The gradient and Newton forms and the bound on `|u*|`
-stay at level 2, and no other statement is at level 1.
+2026-10-05: one real error, fixed; seven minor points, applied).
 
 The additions of v2.2 (2026-10-13): seven research notes were adjudicated
 result by result by three independent AI contexts of the same provider,
 none of which wrote the notes it judged. They gave 61 verdicts (two
 results were judged under two themes): 46 enter (28 as they stood, 18
 with a correction), 14 are left for a later edition, and one is not a
-mathematical statement and enters no theory text.
-The contexts recomputed the decisive calculations by machine on
-2026-10-13 with their own scripts, not the notes' checkers: over 20,000
-symbolic, exact and numeric checks, with no disagreement with any note
-(level 2 where the text says so). The general arguments marked level 3 in
-Models 4.1, 4.5 and 4.6, and the conditioning steps, the martingale
-property and the comparison principle of Model 4.11, were read by those
-contexts (level 3). They found no false result in the notes; the
-corrections concern hypotheses, the wording of statements and proofs,
-notation, references and which part of a result enters.
-
-The text of these additions and the v2.2 publication copy were then read
-by two more independent AI contexts of the same provider (2026-10-13),
-which recomputed the decisive calculations with their own scripts, with no
-disagreement with any number. A mathematics read checked every added or
-changed statement for truth, complete hypotheses, status, level and
-notation: four real errors and thirteen minor points. A publication read
-checked that copy against the living texts and the metadata, and the PDF
-on its rendered pages: five real errors and twelve minor points. Two real
-errors were found by both. The well bullet of Model 4.5 opened by saying
-that the barrier, not the curvature, sets the time spent in a well, which
-is false at a given noise level (at equal barrier and `ε` the mean time is
-proportional to `1/J''(q*)`); it now says that the barrier sets the
-exponential rate as `ε → 0`. And §0.2's status rule did not cover the
-proofs that rest on research notes. The others: in the composed
-self-models of Model 4.6, the shared sign was not said to be independent
-of the parameters, and the numbers given hold for `F_req = 1`; in two
-phases, the return of the offset was stated for every locked pair and
-holds for `|Δω| < K_1 + K_2`; the header, the version note and the
-metadata dropped the hypothesis `κ_F > 0`; the Spanish summary said things
-the text does not say; and the PDF set four formulas wrongly, three of
-them as the PDF of v2.1 did. All are fixed, and each fix that changes a
-claim was recomputed by machine on 2026-10-13. Of the 25 minor points, 23
-are applied, one in part (the notes were said not to be deposited with
-the record; the theory lead then decided to deposit them, see Proofs
-below) and one is not (the paths of the notes stay as written, as
-provenance).
+mathematical statement and enters no theory text. The contexts recomputed
+the decisive calculations by machine on 2026-10-13 with their own scripts,
+not the notes' checkers: over 20,000 symbolic, exact and numeric checks,
+with no disagreement with any note (level 2 where the text says so). The
+general arguments marked level 3 in Models 4.1, 4.5 and 4.6, and the
+conditioning steps, the martingale property and the comparison principle
+of Model 4.11, were read by those contexts (level 3). The text of these
+additions and the v2.2 publication copy were then read by two more
+independent AI contexts of the same provider (2026-10-13), a mathematics
+read (four real errors, thirteen minor points) and a publication read
+(five real errors, twelve minor points), two real errors found by both;
+all real errors were fixed, and 23 of the 25 minor points applied, one in
+part and one not.
 
 The corrections of v2.2.1 (2026-10-14): after v2.2 was published,
 independent AI contexts of the same provider read its record again area by
-area (the mathematics of Models 4.1, 4.5, 4.6 and 4.11, the records, the
-PDFs, the summaries, the deposited copies and the texts that use GTPA, and
-three areas that a further context found unchecked), and one or two more
-contexts checked each finding, trying to refute it: 75 findings were
-confirmed and 3 refuted. They found no false result. The corrections
-listed above are the confirmed findings that concern this text and its
-files, but for the two left as published, and one side effect of a
-converter fix for the notes, the display of `BLOCK-C-OBJECTS` set as
-mathematics; the other findings concern working records and surfaces
-outside this record. Of the findings corrected here, three were real
-errors (the citation of the `π` prefactor, the summaries of the wells
-result, and the description of v2.1's collectives) and the others minor.
-To check the corrected citation, the Laplace step of
-Model 4.5 was recomputed by machine on 2026-10-14 (the half and the whole
-Gaussian symbolically, and the closed formula by quadrature on two wells,
-whose ratio to the `π` form tends to 1; the text keeps level 3 for the
-step), and Berglund's equations were checked against its arXiv version.
-
-These corrections and this copy were then read by two more independent
-AI contexts of the same provider (2026-10-14). A mathematics and wording
-read checked every changed sentence against its finding and recomputed by
-hand the mathematics the corrections touch: three real errors and eight
-minor points. A publication read checked this package against the living
-texts, the sources of the notes and the records: three real errors and
-fourteen minor points. One real error was found by both, so there were
-five. Three are in this record: Result H.4's row gave the least effort to
-leave a well for the first-order base in general, where it holds on
-Model 4.5's declared well only (with the mobility `½` the reversed path
-costs `2λ_effort ΔJ`); §0.3 said that every use of `D` in Model 4.11 is
-even in `D`, which fails in the proof of its first bullet and holds in the
-variants and the Scope; and this header pointed to an AC-5 (b) in a note
-that has none. The other two concern working records outside this
-record. All five are fixed, and the first two were recomputed by machine
-on 2026-10-14. The minor points that concern this record are applied,
-among them the separating record of Model 4.6, now stated for `N = 2, 3`,
-where it was checked, but one in part: the quoted words of the go-ahead
-are dropped from `BLOCK-C-OBJECTS`, whose PDF is rebuilt, and stay in the
-two block files whose PDFs are v2.1's, until those are rebuilt. The fixes
-were re-read once by one more independent AI context of the same provider
-(2026-10-14), which found no real error and nine minor points, all
-applied; these nine edits were not re-read.
+area, and one or two more contexts checked each finding, trying to refute
+it: 75 findings were confirmed and 3 refuted, with no false result. These
+corrections and the v2.2.1 copy were then read by two more independent AI
+contexts of the same provider (2026-10-14), which found five real errors in
+all, fixed, and the fixes were re-read once by one more context, which
+found no real error and nine minor points, all applied.
 
 Part H: the decisive calculations of Results H.6, H.7, H.8 and H.11, the
 identity of Model H.9, the two equivalences of Definition H.3 and two
@@ -317,76 +626,71 @@ For Result H.14 (2026-10-06): 23 symbolic checks, the exact isolation of
 exact signs, 0 disagreements (level 2); the argument of its step (1) off
 the stable set, the estimates of its step (3) and the argument of its
 step (4) were checked by hand by independent readers (level 3). The
-dispositions of Annex H-A are a reading (level 4).
-Part H was read once by an independent AI context of the same provider
-(2026-10-05): it recomputed the decisive calculations and the annex counts
-with no disagreement and found four real errors (overclaims or source
-mismatches) and nine minor points, all fixed. Result H.14 was read once
-(2026-10-06) in two lenses, its proof and a recomputation from scratch:
-no disagreement with any number, no real error, and thirteen minor
-points, twelve applied in the text and the thirteenth (a stale roadmap
-row) applied outside it. In v2.2 Part H changed only in three pointers to
-Model 4.6 and in Definition H.1, which now names it Part H of GTPA (added
-in v2.1), and in v2.2.1 only in two rows that point to Model 4.5 (one of
-them in Result H.4, which gains two citations) and in its list of note
-IDs; no result of Part H changed in its hypotheses, conclusion or level.
+dispositions of Annex H-A are a reading (level 4). Part H was read once by
+an independent AI context of the same provider (2026-10-05), which found
+four real errors and nine minor points, all fixed, and Result H.14 once
+more (2026-10-06), with no real error and thirteen minor points; the
+release read of the v2.1 copy (2026-10-06) checked by hand the argument of
+its step (1) off the stable set (now level 3). In v2.2 and v2.2.1 Part H
+changed only in pointers and citations; in v2.3 it gains the sentence and
+the two paragraphs above and names the myopic rule, and no result of Part
+H changes in its hypotheses, conclusion or level.
 
-The release read of the v2.1 publication copy (2026-10-06), by one more
-independent AI context of the same provider, recomputed the table and the
-closed forms of Result H.14 with no disagreement and checked by hand the
-argument of its step (1) off the stable set (now level 3). It found two
-real errors, both fixed: the PDFs set the formulas as code and dropped or
-misplaced some bars, dots and tildes over Greek letters (they are now
-compiled with LaTeX), and a sentence of the Spanish summary, which is not
-part of this record, misstated the Lean check. It found ten minor points,
-all applied (one in part: a later pass over the Reino's own pointers is
-left to the Reino).
-
-None of the fixes of these reads was re-read. Only the core of Result 2.5
-is checked in Lean, and no AI system of another provider has checked any
-of this text.
+No AI system of another provider has checked any of this text.
 
 **Proofs.** The core's proofs are cited by ID (the short proofs of
-Model 4.11 are written out in place). They are in three files published
-with this record: `BLOCK-B-ANSWERS.pdf` (B-nn), `BLOCK-C-THEOREMS.pdf`
-(CT-nn) and `BLOCK-C-OBJECTS.pdf` (CO-nn). Their texts are unchanged since
-v2.0, except, in `BLOCK-C-OBJECTS`, the quotation of §3.10, the words of a
-go-ahead its opening record quoted, and the status line that records
-them; `BLOCK-C-OBJECTS.pdf` is rebuilt with the build of
-this record, and the other two PDFs are those of v2.1. The additions of
-v2.2 marked "`PROVED` in the note" rest on the proofs of the five research
-notes named with them (revisable notes, four in Spanish and one in
-English, not part of this text). Public copies of the five are deposited
-with this record as `RESEARCH-NOTES-v2.2.1.pdf`, as the adjudication read
-them, omitting their provenance line, their pointers to unpublished
-working files and, in one note, a closing remark on internal use; their
-status lines, check levels and what they say GTPA contains are those of
-the notes before the adjudication (their base is GTPA v2.1), and where
-this text states a result with other hypotheses, wording or level, this
-text governs. They are the copies deposited with
-v2.2, with one pointer to an essay now named as unpublished; the
+Model 4.11 and most proofs of the v2.3 and v2.4 additions are written out in place).
+They are in three files published with this record:
+`BLOCK-B-ANSWERS.pdf` (B-nn), `BLOCK-C-THEOREMS.pdf` (CT-nn) and
+`BLOCK-C-OBJECTS.pdf` (CO-nn). v2.4 changes none of the three. In `BLOCK-C-THEOREMS`, v2.3 changed only
+CT-12's declared model 𝔄, which now writes the time `τ_m` of the myopic
+step, its opening record, which no longer quotes the words of a go-ahead
+(as `BLOCK-C-OBJECTS` since v2.2.1), and its status block, which records
+both; no proof, number or verdict changed, and its PDF is v2.3's.
+`BLOCK-B-ANSWERS` is unchanged since v2.0 (its PDF is v2.1's), and
+`BLOCK-C-OBJECTS` since v2.2.1; the three PDFs of this record are byte copies
+of those of v2.3. The additions of v2.2 marked "`PROVED` in the note" rest on
+the proofs of five research notes (revisable notes, four in Spanish and one
+in English, not part of this text); public copies of the five are
+deposited with the v2.2.1 record as `RESEARCH-NOTES-v2.2.1.pdf`, and
+again, unchanged, with the v2.3 record in `RESEARCH-NOTES-v2.3.pdf` and in this
+record's `RESEARCH-NOTES-v2.4.pdf`, as the adjudication read them, omitting their provenance line, their pointers to
+unpublished working files and, in one note, a closing remark on internal
+use; their status lines, check levels and what they say GTPA contains are
+those of the notes before the adjudication (their base is GTPA v2.1), and
+where this text states a result with other hypotheses, wording or level,
+this text governs. The additions of v2.3 marked "`PROVED` in the note"
+(Model 4.10, Reserve and inflow (e) and Feedback inflow (b) to (e)) rest on
+the research note motivacion-y-liquidez (revisable, in Spanish, not part
+of this text), of which a public copy is deposited with the v2.3 record in
+`RESEARCH-NOTES-v2.3.pdf` and again, unchanged, with this record, in the same
+`RESEARCH-NOTES-v2.4.pdf`, under the same rule: as the adjudication read it, without its provenance
+line and its pointers to unpublished working files; its status lines,
+levels and what it says GTPA contains predate the adjudication (its base
+is GTPA v2.2.1), and this text governs where it differs. The other two
+notes of v2.3, and the two of v2.4 (modo-manual-como-modo-meta and
+conexiones-de-lo-declarado), are cited, not deposited: no result rests on
+them alone, and v2.4 deposits no new note. The
 References give each note's path and the commit at which it was read.
-Every PDF of this record is compiled with LaTeX (Tectonic 0.17.0, XeTeX
-engine), with the formulas set as mathematics. Part H's proofs are written
-out in place. The Lean file of the core of Result 2.5,
-`GtpaControlLaw.lean`, is deposited with this record, unchanged since
-v2.1; its header names the Lean toolchain and the mathlib revision it was
-compiled with. The errata annex is `CROSSWALK-v1.2.md`, deposited with
-this text as `CROSSWALK-v1.2.pdf`, unchanged since v2.1.
-The names of the
-author's internal consumers, repository paths and commit hashes in the
-text are provenance only.
+Every PDF of this record is compiled with LaTeX (Tectonic, XeTeX engine),
+with the formulas set as mathematics. Part H's proofs are written out in
+place. The two Lean files are deposited with this record; their headers
+name the Lean toolchain and the mathlib revision they were compiled with.
+The errata annex is `CROSSWALK-v1.2.md`, deposited with this text as
+`CROSSWALK-v1.2.pdf`, unchanged since v2.1. The names of the author's
+internal consumers, repository paths and commit hashes in the text are
+provenance only.
 
 **Reading one document.** "GTPA v2" in the text names the core (§0–§5),
-which v2.0 published and v2.1, v2.2 and v2.2.1 keep, v2.2 with the
-additions above and v2.2.1 with its corrections;
-where the text says "Part H of GTPA v2.1", it names Part H as v2.1
-introduced it, which v2.2 and v2.2.1 keep; where Part H says "GTPA v2.0",
-it means that core as v2.0 published it. Part H follows §5: its sections
-are §H.0–§H.6 and Annex H-A, and its statements are numbered H.1–H.14
-(Definition H.1, ..., Result H.14); the core's are numbered by section
-(Definition 2.1, Model 4.7). The errata annex and the references of both
-parts close the document.
+which v2.0 published and v2.1, v2.2, v2.2.1, v2.3 and v2.4 keep, v2.2, v2.3
+and v2.4 with their additions and v2.2.1 with its corrections; where the text says
+"Part H of GTPA v2.1", it names Part H as v2.1 introduced it, which the
+later editions keep; where Part H says "GTPA v2.0", it means that core as
+v2.0 published it. Part H follows §5: its sections are §H.0–§H.6 and Annex
+H-A, and its statements are numbered H.1–H.14 (Definition H.1, ...,
+Result H.14); the core's are numbered by section (Definition 2.1, Model
+4.7, Definition 2.10). The errata annex and the references of both parts
+close the document.
 
 ```text
 physics = CLOSED     MATH<->GTPA = UNBOUND
@@ -395,14 +699,20 @@ physics = CLOSED     MATH<->GTPA = UNBOUND
 GTPA v2 states what can be said exactly, under written hypotheses, about an
 agent that acts on a noisy base motion. The base is the motion of the UFD
 nucleus. The agent reads the base through a lens, estimates an error, chooses
-an action by one control law with one effort metric, and adds that action to
+an action by a declared rule with one effort metric (in the core, the control
+law; in Model 4.7 and Part H, the myopic rule, which takes a gradient step
+where the control law takes a Newton step, for the demand that gives both the
+same linear term: Definition 2.10, Result 2.11), and adds that action to
 the base drift with a dial `η`; at `η = 0` the base is recovered exactly, and
 the efficacy of the action is measured against that ablation. Everything else
 is a worked model, declared as such. The proofs live in the block files and
 are cited by ID (the short proofs of Model 4.11 are written out in place;
 some additions of 2026-10-13 rest on the proofs of the research notes named
-with them, deposited with the GTPA v2.2.1 record as `RESEARCH-NOTES-v2.2.1.pdf`);
-the audit of v1.2, statement by statement, is the errata annex.
+with them, deposited with the GTPA v2.2.1 record as
+`RESEARCH-NOTES-v2.2.1.pdf`, and some additions of v2.3 on the note named with
+them, deposited with the GTPA v2.3 record in `RESEARCH-NOTES-v2.3.pdf`, which
+holds the five again, unchanged); the audit of v1.2, statement by
+statement, is the errata annex.
 Part H (after §5) reads the human sector as a class of declared models of
 this core; its evidence as a description of any person is zero.
 
@@ -434,8 +744,11 @@ class of declared models of this core, with zero evidence about any person.
   remark on internal use; their status lines, check levels and what they
   say GTPA contains are those of the notes before the adjudication (their
   base is GTPA v2.1), and where this text states a result
-  with other hypotheses, wording or level, this text governs); the notes
-  are not part of this text), `STANDARD_FACT` (a
+  with other hypotheses, wording or level, this text governs), or, for the
+  note behind the v2.3 additions to Model 4.10, with the GTPA v2.3 record (a
+  public copy in Spanish under the same rule, whose base is GTPA v2.2.1, in
+  that record's `RESEARCH-NOTES-v2.3.pdf`, which holds the five again,
+  unchanged); the notes are not part of this text), `STANDARD_FACT` (a
   textbook fact with the reference given there) or `OPEN`. Admitted ledger
   records are cited as `ledger` with their C-ID; they keep the ledger's own
   status and authority.
@@ -443,10 +756,11 @@ class of declared models of this core, with zero evidence about any person.
   (2) its decisive calculation recomputed by machine (on 2026-09-26, or on
   the date a later addition states, symbolic or numeric, run once, nothing
   added to the repository) and agreed; (3) read
-  by an independent AI context only; (4) written only. Only the part of
-  Result 2.5 named there is at level 1 (Lean, since 2026-10-05); no other
-  statement is. Where a result combines `PROVED` and `STANDARD_FACT`, its level is
-  that of the proved part; the cited textbook fact is at level 3.
+  by an independent AI context only; (4) written only. Only the parts of
+  Results 2.5 and 2.7 and of Models 4.1, 4.3 and 4.5 named there are at
+  level 1 (Lean: Result 2.5 since 2026-10-05, the others since v2.3); no
+  other statement is. Where a result combines `PROVED` and `STANDARD_FACT`,
+  its level is that of the proved part; the cited textbook fact is at level 3.
 - IDs: `U-nn` in `ufd/UFD-NUCLEO.md`; `B-nn` in `BLOCK-B-ANSWERS.md`; `CT-nn`
   in `BLOCK-C-THEOREMS.md`; `CO-nn` in `BLOCK-C-OBJECTS.md`; `D-nn` in
   `CROSSWALK-v1.2.md` §4; verdict rows (EG-...) in `CROSSWALK-v1.2.md` §1.
@@ -463,8 +777,11 @@ class of declared models of this core, with zero evidence about any person.
   (automodelo-colectivo); in `notas/reflexiones/`, AB-
   (atraccion-frente-a-borde), CG- (calibrado-y-ganancia), TER-
   (disenar-el-terreno), AC- (acoplamiento-entre-dos), NE-
-  (necesidad-referencia-y-escasez), PO- (practica-ocasiones-y-prediccion)
-  and TP- (leer-las-tres-partes). Not every family is cited here; the C-nn
+  (necesidad-referencia-y-escasez), PO- (practica-ocasiones-y-prediccion),
+  TP- (leer-las-tres-partes), ML- (motivacion-y-liquidez), FA-
+  (forma-de-la-mejor-accion), UA- (umbral-por-acumulacion), MM-
+  (modo-manual-como-modo-meta) and CX- (conexiones-de-lo-declarado). Not
+  every family is cited here; the C-nn
   of the VIDA note are not ledger C-IDs, which are written GTPA-C0nnn or
   C0nnn. These IDs are never renumbered. Two notes use AC-, so an AC- ID is
   always cited with its note.
@@ -497,13 +814,14 @@ clash is resolved.
 | `σ_cut` | threshold of the spectral filter (Result 2.6) | v1.2's `epsilon` (Thm 7.1); CT-05 writes `τ`, CO-01 writes `θ` |
 | `e_0`, `K` | initial error size and declared tolerance of the horizon estimate (Model 4.8) | v1.2's `epsilon_measure`, `K_scale` (Thm 6.2); D-09 writes `δ`, `K` |
 | `λ_effort` | effort weight `> 0`; the effort metric is `λ_effort\|u\|²` | CT-05 writes `λ`; CT-12's `λ` is the same weight; eigenvalues are written `λ_i(·)`; the Lyapunov exponent is `λ_L` |
-| `β` | declared positive weight of the informational part of `S_total` | no `k_B·T·ln 2` reading (v1.2 Def 4.1); MATH's `β` enters only as `ε = 1/β` (Definition 1.6); B-05's `β` (a rate) is not used |
+| `β` | declared positive weight of the informational part of `S_total`; the myopic rule weighs the rate of a seen error by `βτ_m` (Definition 2.10) | no `k_B·T·ln 2` reading (v1.2 Def 4.1); MATH's `β` enters only as `ε = 1/β` (Definition 1.6); B-05's `β` (a rate) is not used |
 | `Π` | the lens, `Π ∈ C²(R^n; R^d)` (B-01) | policies are `π`; CT-15's set of policies is `𝒫`; the density `e^{−J/ε}/Z_J` is written `μ_J` (U-08 (b); U-07 (b) writes `π`) |
 | `π`, `ê` | policy; estimated error signal (C0107's `pi`, `e_hat`) | — |
 | `B` | action coupling `B(q) ∈ R^{n×k}` (v1.2 Ax 7.1; C0107's `B_act`) | not MATH's `B_cert`; CO-11's Brownian motion `B` is local to CO-11 |
-| `u ∈ R^k` | action | U-15's `k` and CT-12's `k` are local constants |
+| `u ∈ R^k` | action; `u*` the control law's (Result 2.5), `u_my` the myopic rule's (Definition 2.10) | U-15's `k` is a local constant; CT-12's `k := βτ_m/λ_effort` is a rate local to Model 4.7 and Part H |
 | `F_req`, `G_reg` | required drift correction and weight of the local control problem (Definition 2.4) | CT-05 writes `F`, `G` |
 | `AL`, `Z` | local control cost and its Hessian `Z = BᵀG_regB + λ_effort I` (v1.2's `Action_Local`, Def 7.2) | UFD's normalizer `∫e^{−J/ε}` is written `Z_J`; the state space of the N0 slot is written `𝒵` |
+| `E_model`, `τ_m`, `u_my`; `Δt` | a declared seen error (the cost put on the perceived error `ê`; Part H's Σ_H gives it that name too), a `C¹` function of `ê` and of the model state, the declared time of the myopic step and the myopic action (Definition 2.10; Model 4.7's `E_model = ½θ²s²x²` is one); the length of an interval, local to Model 4.7's last bullet (and, as the length of a step of the territory, to One step in one dimension (c), as in the row of `λ_size` below) | `E_H` (Def 5.1) and `E` (expectation) are other objects; `τ_m` is not U-13's `τ_D`, Model 4.11's `τ` or Part H's `τ(t)`; the myopic rule is not the one-step policy of Result 2.8 without (X), which the notes ACT- and LA- call myopic |
 | `(𝒵, L0, D0, P0)` | the N0 slot (Definition 1.2) | THEORY-STATE and C0107 write `Z` |
 | `η`, `η̄` | lift dial, `η = 0` the ablation | v1.2's `eta_est`, `eta_real` (gain) and `eta_regen` are other objects; `η_regen` keeps its subscript |
 | `Γ_T` | signed efficacy at horizon `T` (Definition 3.1) | C0108's `Γ_{h,V}^{η\|0}`; always with its subscript. `Γ_cog` is the model-side coefficient of Ax 6.1; U-11's `γ`, `Γ` are coefficients of `(q,p)` systems; Model 4.2's damping matrix is `Γ_d` |
@@ -517,7 +835,11 @@ clash is resolved.
 | `q_s`, `D`, `ℓ`, `J_1`; `c_hold`, `C_red`, `T_red`, `J_0`, `J_extra` | local to the bullets added on 2026-10-13 to Model 4.5 (the barrier top of a declared well, a strict local maximum of `J` that the text calls the saddle, as the metastability literature does in one dimension, not a saddle in U-12 (c)'s sense; U-13's domain `(−∞, q_s)`; a length scale and a fixed profile) and to Model 4.1 (the running cost of holding, the one-off cost of a redesign, the horizon at which they tie, a base landscape and an extra part of it) | the source notes write `x_s`, `w`, `g`, `κ` (atraccion-frente-a-borde) and `κ`, `c`, `m`, `a`, `D`, `T*` (disenar-el-terreno, with `c` for `q*` and `m` for `q̄`); Model 4.4's distance `D`, Model 4.11's difference `D` and window `ℓ`, Part H's recoding scale `ℓ` (Definition H.3), the lift direction `g`, Result 3.2's `w`, Model 4.3's `κ`, the noise dimension `m`, Model 4.7's rate `a`, Result 3.3's `T*` and the coherences `C_ij`, `C̄` are other objects |
 | `ϑ`, `ϑ_i`, `B_i(ϑ)`, `Y_i`, `Q_i`, `Z_Q`, `ξ`, `ξ_i`, `p_ref`; `q_1`, `q_2`, `ω_i`, `Δω`, `ω̄`, `K_1`, `K_2`, `q_3`, `K_3`, `K'_3` | local to the bullets of Model 4.6 added on 2026-10-13: the members' parameters and each member's own, the member's block of the coupling, records, calibrated self-models, the Hessian of a model `Q`, shared or independent reference signs and the probability of `+1`; two phases (base coordinates), their rhythms, the rhythm mismatch, the common rhythm, the gains, a third phase and its pulls on `q_2` and `q_1` | the source notes write `θ_i`, `H_i`, `F`, `a`, `p` (automodelo-colectivo) and `θ_i`, `Ω`, `K`, `b`, `b'`, `λ` (acoplamiento-entre-dos); Model 4.7's `θ`, Model 4.8's `K`, Model 4.10's `b`, the Hessian `H`, Model 4.6's total `F` and bare `P`, the regularizer `δ`, the lift direction `g`, Result 2.2's `ξ`, Model 4.11's `Ω`, Model 4.11's channel `Y` (not the records `Y_i`), the opportunity function `Ω`, and Part H's `ξ` and `ω = (ω₊, ω₋)` (Result H.14) are other objects |
 | `F`, `Ω`, `P(·)`, `D`, `I₁`, `I₂`; `S`, `P_S`, `\|·\|_Z`, `S_j`, `P_j`, `γ_j`, `φ`, `j*`, `j₁`, `Z_i`, `B̄_i`; `χ`, `Y`, `y₋`, `y₊`, `σ_o`, `W_o`, `W̄`, `ϱ`, `ℱ_t`, `p_t`, `p_i`, `w_t`, `ν`, `ℓ`, `F₋`, `F₊`, `κ_F`, `𝒱`, `c_o`; `c`, `g` | local to Model 4.11: random target, probability space, probability, difference of actions `u₁ − u₂`, information σ-algebras; a fixed action subspace, its `Z`-orthogonal projection and the norm of `Z`, a menu of subspaces with their projections and costs, the menu's value function, a maximizer and the earlier choice, the conditional Hessian and mean of a random `B`; the hidden mode, the channel, the two levels and the noise size of a channel with known levels, the channel's noise, the innovation, the signal per unit time, the observed history, the posterior and the posterior given `I_i` (`p_i`, `i = 1, 2`, not `p_t` at `t = i`), its variance, the switching rate, the window length, the two values of the target, the mode gain, the value of a window, a cost per window; the cost and the gain of observing (Scope) | Model 4.6's total `F`, Perelman's `F` (Model 4.9), the opportunity function `Ω` (Model 4.10), the bare `P` of Models 4.4 and 4.6, the distance `D` of Model 4.4, Model 4.5's domain `D` and length scale `ℓ` and the identity `I` are other objects; so are Model 4.7's interrupt `S` and `p_S`, Result 2.6's `S`, B-03's recoding `φ`, Model 4.6's perturbation `w` and Result 3.2's `w`, Model 4.6's records `Y_i`, the lift direction `g`, Model 4.3's `κ`, the base noise `W`, U-15's `γ` (used in Models 4.1 and 4.5), the `c` of Models 4.4, 4.7 (with `c'`), 4.8 and 4.10, the measure `dν` of Model 4.9, Model 4.7's `ν_run`, `ν_sh`, and Part H's `c` and `ℓ` (Definition H.3) and filter rate `κ`, profile `φ`, state `z`, action gain `g := kr²` and `S₁`, `S₂` (Result H.14), the bounded Lipschitz `χ` local to the proof of Result H.14 and the dimension `p` of `z` (Model H.10); `ν` is the switching rate of Part H's Model H.10. The research notes write, in CG-, `S` for `ϱ`, `h` for `ℓ`, `π` for `p`, `κ` for `κ_F`, `𝒢` for `𝒱`, `δ` for `F₊ − F₋`, `Ī` for `W̄`, `f(a(τ))` for `F_{χ(τ)}`, and a mode `a(t) ∈ {a₋, a₊}` read through `dY = a dt + σ_o dW_o` (the channel with known levels, with `a±` for `y±`) for `χ`; in CCI-, `κ_j` for `γ_j`, `v_I` for `u_i`, `Z_I` for `Z_i`, `B_θ` for `B`, and `u*(I)` for the menu's optimum `P_{j*}u_i`; in IAC-, `P` for `P_S` and `u*(I)` for `u_i`. IAC- and CCI- write `G`, `λ` for `G_reg`, `λ_effort`, and `D` for `u₂ − u₁`, the opposite sign (every use of `D` in the variants and the Scope is even in `D` or is `E[D \| I₁] = 0`). In IAC- and CCI-, `S` is the subspace, as here |
-| `τ` | not used by the core, except U-13's exit time `τ_D` (Result 1.4, Model 4.5) and the decision time `τ` local to Model 4.11 | v1.2's `tau` (Ax 0.2, Def 1.2, Protocol 11.1) has no referent in v2; Perelman's `τ` (App E) is not used either; Part H's time change `τ(t) := ∫_0^t x²` (§H.0) is another object |
+| `b`, `α`, `P_real`, `c`; `ι`, `b_0`, `D_b`, `b*`, `T_dry`, `t_1`, `ζ`, `ψ`, `s_1`, `ῑ`; `ρ`, `ι_c`, `ι_0`, `ι_1`, `Λ`, `s*`, `t_0`, `τ_r`, `k_r`, `A_r`, `P_f`, `P_c`, `α_c`, `P̄` | Model 4.10's Budget: the reserve, the conversion, the realized result and the spending; local to the bullets of Model 4.10 added in v2.3: the inflow `αP_real`, the initial reserve, the cumulative deficit, the minimum reserve (`b*_ι` under a named inflow `ι`), the length and start of a dry stretch, the weight and profile of an added inflow, the first time of the largest deficit, a mean inflow; the rate and threshold of the feedback, the initial inflow and the inflow after a dry stretch, `Λ(x) = x − 1 − ln x`, the time of the lowest reserve, the time the inflow stops, the delay, gain, action and floor of Feedback inflow (c), the threshold result of the first declaration of Feedback inflow (a), and the threshold conversion and the fixed result of the second; `s` in `D_b(s)` is a time, as in the Budget, and `T` a horizon, as in Definition 3.1; no unit or time scale is declared (Definition 1.2, UNITS) | the source note writes `i` for `ι`, `D` for `D_b`, `L` for `T_dry` and for the horizon `T` of Reserve and inflow (c), `δ` and `g` for `ζ` and `ψ`, `k` for `k_r`; UFD's index `i` (UFD §0), the drift `b` of Definition 1.2 and of U-09, U-09's `α` and `ρ_V`, Result H.14's size `α`, the generator `L`, `(L_η)` and the N0 slot's `L0`, the distance `D` of Model 4.4, the domain `D` of Model 4.5 and the difference `D` of Model 4.11, the regularizer `δ`, the lift direction `g`, the mobility `G`, U-07's density `ρ_t`, Model 4.11's `ϱ`, Part H's `ρ±` (Model H.10) and its `ρ±*` and `ρ̄*`, U-10's eigenvalue bound `Λ`, Model 4.5's damping `ζ`, Model H.10's `ψ` and the path `ψ` in U-13's proof, Model 4.4's `t_1`, the `k` of U-15 and CT-12, the `s` of Model 4.9 and CT-12 and Part H's lens gain `s`, the circulating field `A`, `P_cat` and the bare `P` are other objects; so are the `c` of the row above, of Models 4.4, 4.7 and 4.8, of U-13 (c) and of Definition H.3 |
+| `λ_size`, `AL_size`, `u*_size`; `Δt`, `Δt_a`, `u*_{Δt}`; `F̂_req`, `λ_0`, `ΔF` | local to the paragraphs added in v2.3 after Definition 2.4 and after Result 2.5: the weight of effort paid by its size, the one-step cost with that effort and its minimizer; the length of a step of Model 4.7's territory, the factor `(e^{aΔt} − 1)/a` of the exact flow over it and the minimizer over the step; a demand the agent acts with in place of `F_req`, a declared value of the effort weight after it has moved, and a part added to the demand. (c) of One step in one dimension uses Model 4.7's `x`, `a`, `s`, `θ`, `k` and `E_model` as there; the `a` of the bullet First order of Model 4.4 is another constant, and its `q`, `D`, `T` are Model 4.4's | the source note writes `g` for a scalar `G_reg`, `λ` for `λ_effort`, `c` for `λ_size`, `AL₁` and `u₁*` for `AL_size` and `u*_size`, `F̂` for `F̂_req`, `λ₀` for `λ_0`, `d` for `ΔF`, `ρ` for `(G_reg)_12`, `δu²` for the added quadratic term (here `½λ_effort u²`) and `s` for the time of a push; the lift direction `g`, Model 4.11's `g` and `c`, Part H's action gain `g := kr²` (Result H.14) and its `c` (Definition H.3), the `c` of Models 4.4, 4.7, 4.8 and 4.10, the lens dimension `d`, the regularizer `δ`, the eigenvalues `λ_i(·)`, Model 4.9's metric `h` and its Laplacian `Δ`, U-13's `ΔJ` and Model 4.6's `Δω` are other objects |
+| `v`, `q_th`, `k`; `s` | local to Model 4.5's Threshold by accumulation (added in v2.3): the constant drift of `J = −vq`, the threshold (there `D := (−∞, q_th)` is U-13's domain, as `(−∞, q_s)` is in the well bullet), the leak rate (U-15's `k`, with `γ = 1`); the gain of the linear lens `Π_s(q) = sq`, as in Model 4.7; no unit or time scale is declared (Definition 1.2, UNITS) | the source note writes `a` for `q_th`, `δ` for `s`, and `σ` for `√(2ε)` (U-15's `σ` with `γ = 1`, so `σ² = 2ε`); Model 4.7's rate `a`, the regularizer `δ`, Part H's noise amplitude `σ` of the territory, the time parameter `s` of Model 4.9 (the row of `s`), the instant `s` of Model 4.10's Budget, the vectors `v` of Result 2.5 and Model 4.11, the unknown `v` of Model 4.7's compensation, U-11's velocity `v := p/m`, Model 4.6's intents `v_i`, Model 4.4's `v`, the variable `v` of the witness `J_1(v)` above, UFD's noise index `k`, CT-12's `k` and the action dimension `k` are other objects |
+| `m`, `ζ`, `ĝ`, `x_b`, `m_b`, `Y_L`, `W_L`; `p₀`, `Λ₀`, `Λ_t`, `Λ*`, `Λ_b`, `d`, `d_b`, `p*`, `ϱ_d`, `Y_d`, `W_d`, `ℱ^d_t`, `τ_Λ`, `T`, `IG`, `Φ_N`, `IG⁻¹`, `h`; `S_int`, `p_int` | local to the two bullets added in v2.4 to Model 4.11 (a look and its threshold; a detector over time): the estimate `2p − 1`, the reliability of a look, the gain of a look at `m = 0`, the threshold of `m²` and its root, the reading of a look and its noise (a sign, not a Brownian motion); the prior law of the mode, the log-odds of a free channel at start, over time, at the alarm level and at the frontier of the look, the distance `Λ₀ − Λ*` and at the frontier, the calibrated probability at the alarm, the signal of that channel, its output and noise and filtration, the alarm time, the horizon, the cdf of the first passage of `ϱ_dτ_Λ` and its inverse, the detection level, and the standard normal cdf `Φ_N`; the interrupt signal of Ax 11.3 and its probability, as the bridge (f) writes them; `p₀` is the `p_t` of the information-over-time bullet at `t = 0`, with the prior `p₀` in place of `½`; `g` and `c` are those of the Scope (the gain and the cost of observing); (a) of the detector bullet takes `q`, `q_th`, `v`, `ε` and `τ_D` from Model 4.5's Threshold by accumulation, with the meaning they have there; no unit or time scale is declared (Definition 1.2, UNITS) | the source notes write `A` for `ĝ`, `C` and `N` for `Y_L` and `W_L`, `S` and `p_S` for `S_int` and `p_int`, `x*` and `m*` for `x_b` and `m_b`, `ϱ_d` as here, `τ_d` for `τ_Λ`, `V` for `g`, `q` for `1 − p₀`, `F(T; d, ϱ_d)` and `G(d, ϱ_dT)` for `IG`, `(ϱ_dT)_min(d, δ)` for `IG⁻¹(1 − δ; d)`, `δ` for `1 − h` and `σ(Λ)` for `e^{Λ}/(1 + e^{Λ})`; the noise dimension `m`, Model 4.5's damping `ζ` and Model 4.10's `ζ`, the circulating field `A`, the regularizer `δ`, Model 4.10's `Λ(x)` and U-10's eigenvalue bound `Λ`, the lens dimension `d`, the horizon `T` of Definition 3.1 (a horizon here too, with no unit), the window's rate `ϱ` of Model 4.11 (`ϱ_d` is the free channel's), its channel `Y`, its noise `W_o`, the base noise `W`, `ℱ_t`, its vectors `v`, Part H's curve `Φ`, the metric `h` of Model 4.9, the bare `C` of v1.2 and the coherences `C_ij`, `C̄`, and the number of members `N` of Model 4.6 are other objects; `ν_run`, `ν_sh` in (f) are CT-14's; `S_int` and `p_int` are the `S` of Ax 11.3 and the `p_S` of CT-14, renamed so as not to read as the subspace `S` and the projection `P_S` of Model 4.11 |
+| `τ` | not used by the core, except U-13's exit time `τ_D` (Result 1.4, Model 4.5), the decision time `τ` local to Model 4.11, the delay `τ_r` local to Model 4.10's Feedback inflow (c) and the time `τ_m` of the myopic rule (Definition 2.10, Model 4.7) | v1.2's `tau` (Ax 0.2, Def 1.2, Protocol 11.1) has no referent in v2; Perelman's `τ` (App E) is not used either; Part H's time change `τ(t) := ∫_0^t x²` (§H.0) is another object |
 
 ### 0.4 What v2 keeps from v1.2
 
@@ -598,7 +920,7 @@ with its status and level.
 | U-08 | under (P), `e^{−J/ε}` is infinitesimally invariant; with a well-posed martingale problem `μ_J := e^{−J/ε}/Z_J` is invariant; (P) is a named hypothesis, not a law | `PROVED` + `STANDARD_FACT` · (a), (c) 2; (b) 3 |
 | U-09 | the correction `ε div G` is needed: in one dimension, without it or with the Stratonovich term in its place, `e^{−V/ε}` is not stationary unless the mobility is constant (K01) | `PROVED` · 2 |
 | U-10 | `\|∇J\|²`, `\|G∇J\|²` and `⟨∇J, G∇J⟩` agree up to one factor only for `G = cI` | `PROVED` · 2 |
-| U-11 | `(q,p)` systems are other objects; their small-parameter limit is the first-order motion with `G = γ⁻¹` (`(mΓ)⁻¹` when `Γ` multiplies `p` and `M = mI`); in one dimension, with a coefficient that depends on `q`, the limit carries the correction `εG'` | `PROVED` + `STANDARD_FACT` · 2 |
+| U-11 | `(q,p)` systems are other objects; their small-parameter limit is the first-order motion with `G = γ⁻¹` (`(mΓ)⁻¹` when `Γ` multiplies `p` and `M = mI`); in one dimension, with a coefficient that depends on `q` and the noise paired to it (`σ² = 2εγ`), the limit carries the correction `εG'` | `PROVED` + `STANDARD_FACT` · 2 |
 | U-12 | at a critical point, a positive definite Hessian gives a strict minimum and an indefinite one a saddle; a singular one is inconclusive (`x⁴` and `x³` at `0`); "rigidity" is that curvature and nothing else | `PROVED`; (e) `DECLARED` · (d) 2; (a)–(c), (e) 3 |
 | U-13 | basins and exit times defined; in the gradient subcase, under the hypotheses of Dembo–Zeitouni, `ε ln E[τ_D] → ΔJ` as `ε → 0`; `ΔJ` alone does not fix the mean exit time | `DECLARED` + `STANDARD_FACT` + `PROVED` · (b), (c) 2 |
 | U-14 | an observable is constant on every path iff `LI ≡ 0` and `Σᵀ∇I ≡ 0`; a silent swap of conventions turns an invariant circle into exponential growth | `PROVED` · (d) 2; (a)–(c) 3 |
@@ -638,7 +960,9 @@ is given by:
 - an estimated error `ê(q)`, a declared `C¹` function of `Π(q)` (and of the
   model state, when the model has one; Model 4.3);
 - a policy that maps the estimated error to an action `u ∈ R^k` (for the core,
-  the control law of Result 2.5);
+  the control law of Result 2.5; a worked model may declare another rule, as
+  Model 4.7 declares the myopic rule of Definition 2.10, related to the
+  control law by Result 2.11);
 - an action coupling `B(q) ∈ R^{n×k}`, locally Lipschitz, which places the
   action in the base drift;
 - the lift direction `g(q) := B(q)u(q)` and a dial `η ∈ [0, η̄]`.
@@ -719,6 +1043,55 @@ the control law, the switch (Result 2.8) and the worked models unless a model
 declares otherwise. Its variant "effort paid by its size, with a cap" is
 worked in Model 4.4 (CT-07).
 
+**One step in one dimension** (added in v2.3 from the research note
+`notas/reflexiones/forma-de-la-mejor-accion.md`, FA-1 to FA-4, whose IDs are
+cited; adjudicated result by result on 2026-11-08). In Definition 2.4 take
+`n = 1`, a scalar action (`u ∈ R`), `B = 1` and a scalar `G_reg > 0`, so that
+`AL(u) = ½G_reg(F_req − u)² + ½λ_effort u²`: `F_req` is the gap and `G_reg`
+its weight. `DECLARED`.
+
+- (a) Quadratic effort. By Result 2.5, `u* = G_regF_req/(G_reg + λ_effort)`:
+  the best action closes the share `G_reg/(G_reg + λ_effort)` of the gap,
+  whatever its size, and leaves `λ_effortF_req/(G_reg + λ_effort)`; the cost
+  left at the minimum is `AL(u*) = ½G_regλ_effortF_req²/(G_reg + λ_effort)`.
+  `PROVED` here (Result 2.5 with `B = 1`; substitute) · level 2 (FA-1 (a);
+  recomputed symbolically by machine on 2026-10-28).
+- (b) Effort paid by its size, in one step and with no cap. With
+  `AL_size(u) := ½G_reg(F_req − u)² + λ_size|u|`, `λ_size > 0`, the unique
+  minimizer is `u*_size = sign(F_req)·max(0, |F_req| − λ_size/G_reg)`. It is
+  `0` while `G_reg|F_req| ≤ λ_size`: in this dead zone the weighted gap does
+  not exceed the cost per unit of action, and the action adds nothing to the
+  base drift (Definition 2.1). Above it, the best action closes all of the
+  gap but the fixed length `λ_size/G_reg`. `PROVED` here (`AL_size` is
+  strictly convex, and `0 ∈ G_reg(u − F_req) + λ_size∂|u|`, with `∂|u|` the
+  subdifferential, gives the formula) · level 2 (FA-1 (a); checked by machine
+  on 2026-10-28 against brute force on 400 cases).
+- (c) Model 4.7's myopic action is the limit of kind (a) over a vanishing
+  step. Take one explicit Euler step of length `Δt > 0` of Model 4.7's
+  territory, `x ↦ x + Δt(ax + u)`, with `u`, `s` and `θ` held over it, and
+  Model 4.7's `k`. The effort over the step plus `kλ_effort` times the
+  seen error `E_model` at its end,
+  `Δt·½λ_effort u² + kλ_effortE_model(x + Δt(ax + u))`, equals `Δt·AL(u)`
+  with `B = 1`, `F_req = −(1 + aΔt)x/Δt` (the action that brings `x` to `0`
+  in the step) and `G_reg = kλ_effortθ²s²Δt`. So by (a) its minimizer,
+  `u*_{Δt} = −kθ²s²(1 + aΔt)x/(1 + kθ²s²Δt)`, closes the share
+  `kθ²s²Δt/(1 + kθ²s²Δt)` of that gap, and `u*_{Δt} → −kθ²s²x`, Model 4.7's
+  myopic action, as `Δt → 0`. With the exact flow over the step,
+  `x ↦ e^{aΔt}x + Δt_a u`, `Δt_a := (e^{aΔt} − 1)/a` (`Δt_a := Δt` if
+  `a = 0`), the cost is again `Δt·AL(u)`, with `F_req = −e^{aΔt}x/Δt_a` and
+  `G_reg = kλ_effortθ²s²Δt_a²/Δt`, and the limit is the same. The weight
+  `kλ_effort` on the end of the step is the one that the myopic update of
+  CT-12 puts on the rate of `E_model`; it is not the integral over the step
+  of the running cost `½λ_effort u² + βE_model`, which weighs `E_model` by
+  about `βΔt` and whose minimizer tends to `0`. This is compatible with Result
+  2.11 (a), which gives an exact relation of the myopic rule to the control
+  law (for the demand built from the rule): with `k := βτ_m/λ_effort`
+  (Model 4.7), the weight `kλ_effort` on the
+  end of the step is `βτ_m`, the weight of the myopic rule of Definition 2.10.
+  The effort is quadratic, so no dead zone enters. `PROVED` here (expand the
+  square; then (a)) · level 2 (recomputed symbolically by machine on
+  2026-11-08; not in the note).
+
 **Result 2.5 (The control law).** `PROVED` in CO-01 (a), (b) and CT-05 (b), (c)
 · level 2; level 1 (Lean, `formal-framework/lean/GtpaControlLaw.lean`) for
 `Z ⪰ λ_effort I` and its invertibility whatever the rank of `B`, the unique
@@ -741,10 +1114,56 @@ The action of the core is `u(q) := u*(q)`, and its lift direction is
 Result 2.5 minimizes `AL` for a given `F_req`; it does not choose `F_req`. A
 policy whose law updates its demand is compared with the observable, horizon,
 start and ablation of Definition 3.1, fixed in advance; a lower `AL` under a
-changed demand is not, by itself, a correction in that comparison (Model 4.7:
-if `a > 0`, from an open set of starts with `x_0 ≠ 0` and `k(s_0θ_0)² < a`,
-Class A drives `E_model → 0` while `E_base → ∞`). `DECLARED` (a reading of Definitions 2.4 and 3.1; no new
-result).
+changed demand is not, by itself, a correction in that comparison (Model 4.7,
+whose myopic rule is the control law for the demand of Result 2.11 (a), which
+`s` and `θ` move: if `a > 0`, from an open set of starts with `x_0 ≠ 0` and
+`k(s_0θ_0)² < a`, Class A drives `E_model → 0` while `E_base → ∞`).
+`DECLARED` (a reading of Definitions 2.4 and 3.1; no new result).
+
+**Three ways to a near-zero action** (added in v2.3 from the same note,
+FA-2). In One step in one dimension (a), after Definition 2.4, let the
+agent act with a demand `F̂_req` in place of the `F_req` of Definition 2.4
+(for instance one computed from another estimate of the error), while its
+cost is charged with `F_req`: it acts with `u = G_regF̂_req/(G_reg + λ_effort)`
+and pays `AL(u)`. The action tends to `0` (i) as `λ_effort → ∞`, (ii) as
+`G_reg → 0` and (iii) as `F̂_req → 0` (in (i) and (ii), `F̂_req = F_req`);
+the action alone does not tell these apart. Two quantities of the model do:
+
+- the cost left, `AL(u)`: in (i) it tends to `½G_regF_req²`, so the whole gap
+  still costs; in (ii) it tends to `0`, so the gap hardly weighs; in (iii)
+  the cost the agent works out, with `F̂_req`, tends to `0`, and the cost it
+  pays, with `F_req`, tends to `½G_regF_req²`;
+- the action once the effort weight is back at a declared `λ_0 > 0`: in (i)
+  it returns to `G_regF_req/(G_reg + λ_0)`; in (ii) it stays at most
+  `G_reg|F_req|/λ_0`, small while `G_reg` is small against `λ_0`; in (iii)
+  it stays bound by what is seen, `G_regF̂_req/(G_reg + λ_0)`.
+
+`PROVED` here (limits of the closed forms of One step in one dimension (a)) ·
+level 2 (FA-2; recomputed symbolically by machine on 2026-10-28). Which of
+the three holds in a case is not said here: the two quantities would have to
+be measured. `DECLARED`.
+
+**A part of the demand the action does not reach** (added in v2.3 from the
+same note, FA-4). In Definition 2.4, let the demand be `F_req + ΔF`. `u*` is
+linear in the demand (Result 2.5), so `ΔF` adds `Z⁻¹BᵀG_regΔF` to the
+action, which is `0` iff `BᵀG_regΔF = 0`, that is, iff
+`⟨Bv, G_regΔF⟩ = 0` for every `v ∈ R^k`. The component of the error
+`F_req + ΔF − Bu` orthogonal to the range of `B` does not depend on `u`. So a
+`ΔF` out of the action's reach (`BᵀΔF = 0`) that `G_reg` mixes with what the
+action reaches (`BᵀG_regΔF ≠ 0`) moves the action along what it does reach:
+this is optimal for that weight, and the error in the unreached part stays
+where it was. Whether the effort grows depends on the rest: with `F_req = 0`
+it grows from `0`, and otherwise the shift may offset part of the action that
+`F_req` asked for. In the plane, take `B = (1, 0)ᵀ`, `ΔF = (0, 1)ᵀ` and
+`G_reg` with `1` on the diagonal and `(G_reg)_12` off it, `|(G_reg)_12| < 1`.
+With `F_req = 0`, the action is `(G_reg)_12/(1 + λ_effort)` and the error in
+the second coordinate stays `1`. With `F_req = (1, 0)ᵀ` and
+`(G_reg)_12 = −½`, adding `ΔF` lowers the action from `1/(1 + λ_effort)` to
+`1/(2(1 + λ_effort))`. `PROVED` here (linearity, with `Z` invertible; `Bu`
+lies in the range of `B`) · level 2 (FA-4; recomputed by machine on
+2026-10-28; the second example, not in the note, on 2026-11-08). Like
+`F_req`, `G_reg` is a declaration: Result 2.5 does not choose it either.
+`DECLARED` (a reading of Definition 2.4).
 
 **Result 2.6 (Computing the law).** `PROVED` in CO-01 (d), CT-05 (d), (e) ·
 level 2. If `Z = USVᵀ` is a singular value decomposition, `VS⁻¹Uᵀ = Z⁻¹`, and
@@ -756,26 +1175,31 @@ discarded coefficients vanish. The filter is a named truncation, not the
 control law. (With `λ_effort = 0`, outside the core, the minimizers solve
 `Zu = BᵀG_regF_req` and the least-norm one is `Z⁺BᵀG_regF_req`.)
 
-**Result 2.7 (Holding a point).** `PROVED` in CT-01 (a) · level 2. With
+**Result 2.7 (Holding a point).** `PROVED` in CT-01 (a) · level 2; level 1
+(Lean, `formal-framework/lean/GtpaHoldResonanceWell.lean`, since v2.3), with
+`∇J(q̄)` a vector and `A(q̄)`, `G(q̄)` matrices. With
 `B = I`, the control that holds `q̄` fixed against the noiseless base drift is
 `u_hold = (G − A)∇J(q̄)`. If `G(q̄) ≻ 0`, it vanishes iff `∇J(q̄) = 0`, and its
 component along `∇J` is `⟨∇J, G∇J⟩` whatever `A`. So, for every cost that is
-positive off `u = 0` (the effort metric included), holding costs exactly at
+zero at `u = 0` and positive off it (the effort metric included), holding
+costs exactly at
 the points that are not critical points of `J`.
 
 **Result 2.8 (The switch between acting and inferring is a corollary).**
 `PROVED` in CO-08 · level 2. Declare the running cost of a mode path
 `m(t) ∈ {act, inf}` as `c_act(t)` in `act` and `β c_inf(t)` in `inf`, with
-`c_act := λ_effort|u*|²` (the effort metric) and `c_inf` a declared inference
-cost (v1.2: `‖dp_est/dt‖²`, for a model side with `p_est`, which is not the
-erasure cost of Ax 4.2). Under hypothesis (X), that neither cost depends on
-earlier choices, the rule "act iff `c_act(t) < β c_inf(t)`" minimizes the
+`c_act := λ_effort|u|²` (the effort metric, with `u` the action of the
+declared rule: `u*` in the core, Result 2.11 (c)) and `c_inf` a declared
+inference cost (v1.2: `‖dp_est/dt‖²`, for a model side with `p_est`, which is
+not the erasure cost of Ax 4.2). Under hypothesis (X), that neither cost
+depends on earlier choices, the rule "act iff `c_act(t) < β c_inf(t)`" minimizes the
 total cost, and every minimizer agrees with it at almost every `t` where the
 two costs differ;
-`β` enters once, on the inference side (CO-08 (a), (b)). Without (X) the rule
-need not minimize (CO-08 (c)); it is then a declared one-step policy. The
-hysteresis clause of v1.2's Ax 7.2 is not stated (EG-05.c stays a lab HOLD;
-C0137 is reserved for it).
+`β` enters once as a weight, on the inference side (CO-08 (a), (b)); with the
+myopic rule of Definition 2.10, `c_act` also carries `β`, through `u_my`.
+Without (X) the rule need not minimize (CO-08 (c)); it is then a declared
+one-step policy. The hysteresis clause of v1.2's Ax 7.2 is not stated (EG-05.c
+stays a lab HOLD; C0137 is reserved for it).
 
 **Definition 2.9 (Costs and the agent's own noise).** `DECLARED`, with B-09
 `PROVED` · level 2.
@@ -789,6 +1213,98 @@ C0137 is reserved for it).
   one-dimensional paired example the variance equals `ε(t)`, that of the
   instantaneous law `N(0, ε(t))`, at every time iff `ε` is constant, and it
   lags behind otherwise (B-09).
+
+**Definition 2.10 (The myopic rule).** `DECLARED` (added in v2.3; the action
+of CT-12's update law, written for the core); its minimizer `PROVED` here ·
+level 2 (recomputed symbolically and on 2000 random cases by machine on
+2026-11-08). Given a declared seen error `E_model ≥ 0`, a `C¹` function of
+the estimated error `ê` and of the model state (Definition 2.1; Model 4.7's
+`½θ²s²x²` is one, `½θ²ê²` with CT-12's perceived error `ê = sx`), the drift
+`f0`, the coupling `B`, the weight `λ_effort` of Definition 2.4, the weight
+`β` of Definition 2.9 and a declared time `τ_m > 0`, the myopic rule takes,
+at each state and with the model state held, the action
+
+```text
+u_my := argmin_u [ ½λ_effort|u|² + βτ_m⟨∇_qE_model, f0 + Bu⟩ ] = −(βτ_m/λ_effort) Bᵀ∇_qE_model ,
+```
+
+the effort plus `βτ_m` times the derivative of `E_model` along `f0 + Bu`
+(with noise and `E_model` of class `C²`, its Itô term, as in Result 2.2 with
+`E_model` in place of `Π`, does not depend on `u`). The objective is
+`½λ_effort|u|²` plus a term linear in `u`, so the minimizer is unique and does
+not read `f0`. Like the control law, the rule looks at one state; it does not
+choose `E_model`, as the control law does not choose `F_req`. In a model whose
+running cost is `½λ_effort|u|² + βE_model` (Model 4.7), `β` weighs `E_model`
+per unit time and the rule weighs its rate, so `τ_m` is a time; with `B = 1`,
+a change of time unit that keeps `S_total` up to a constant factor maps
+`βτ_m/λ_effort` as a rate (Model 4.7, its last bullet). Model 4.7 declares
+this rule (and so do the models of Part H, there); Result 2.11 relates it to
+the control law.
+
+**Result 2.11 (The two one-step rules).** (a) and (b) `PROVED` here · level 2
+(recomputed by machine on 2026-11-08: symbolically and in exact arithmetic in
+one coordinate, and on 2000 random cases for each claim, with `n` and the
+dimension of `u` at most 5 and `G_reg` positive definite or of rank one); (c)
+and (d) `DECLARED`. With the objects of Definitions 2.4 and 2.10, at one
+state:
+
+- (a) The myopic rule is the control law for one demand, built from the rule
+  itself. If `G_reg ≻ 0`, the demand
+  `F_req := −βτ_m(G_reg⁻¹ + λ_effort⁻¹BBᵀ)∇_qE_model`, that is
+  `F_req = Bu_my − βτ_mG_reg⁻¹∇_qE_model`, gives `u* = u_my`. This demand
+  reads `G_reg`, `λ_effort` and `B` as well as `E_model`; it is of the kind
+  Definition 2.4 names (the descent direction of a declared error, here
+  scaled by a matrix) when `B` is constant or a function of `Π(q)` (Model 4.7:
+  `B = 1`). In one coordinate with `B = 1` it is the only demand that does,
+  `F_req = −βτ_m(1/G_reg + 1/λ_effort)∂_xE_model`, and `u_my` closes the
+  fraction `G_reg/(G_reg + λ_effort)` of it; in Model 4.7,
+  `F_req = −(k + βτ_m/G_reg)θ²s²x`: the descent direction of `E_model`, scaled
+  by `βτ_m(1/G_reg + 1/λ_effort)`, so the demand itself carries the price of
+  effort. With `G_reg ⪰ 0` singular, some demand gives `u_my` iff `u_my` is
+  in the range of `BᵀG_reg` (with `G_reg = 0`, iff `u_my = 0`). This does not
+  single the rule out: with `G_reg ≻ 0`, as `F_req` ranges over `Rⁿ`, `u*`
+  ranges over `(ker B)^⊥`, which holds `u_my` and every action that spends
+  nothing on `ker B`. Proof: with that demand,
+  `BᵀG_regF_req = −βτ_mBᵀ∇_qE_model − (βτ_m/λ_effort)BᵀG_regBBᵀ∇_qE_model = Zu_my`,
+  so `u* = Z⁻¹BᵀG_regF_req = u_my` (Result 2.5). In general `u* = u_my` iff
+  `BᵀG_regF_req = Zu_my = BᵀG_reg(Bu_my) + λ_effort u_my`, which some `F_req`
+  solves iff `u_my` is in the range of `BᵀG_reg`; in one coordinate,
+  `G_regF_req = (G_reg + λ_effort)u_my` fixes `F_req`. With `G_reg ≻ 0` that
+  range is `(ker B)^⊥`, which `Z` maps onto itself.
+- (b) With the same linear term the two rules differ. If instead the demand is
+  declared so that the two objectives have the same term linear in `u`,
+  `BᵀG_regF_req = −βτ_mBᵀ∇_qE_model` (in Model 4.7, for instance,
+  `G_reg = βτ_m`, which is `β` with `τ_m` one unit, and
+  `F_req = −∂_xE_model`), then `u_my = −λ_effort⁻¹∇AL(0)`, a gradient step of
+  size `1/λ_effort` from `u = 0`, and `u* = −Z⁻¹∇AL(0)`, the Newton step of
+  Result 2.5. So `u* = λ_effortZ⁻¹u_my`, `|u*| < |u_my|` unless both are `0`
+  (`|u_my|` is Result 2.5's bound), and `u* → u_my` as `BᵀG_regB → 0` with
+  that term fixed. In one coordinate with `B = 1`,
+  `u* = λ_effort u_my/(λ_effort + G_reg)` and `u_my = (G_reg/λ_effort)F_req`,
+  more than the whole demand when `G_reg > λ_effort`. In that instance of
+  Model 4.7, `u* = u_my/(1 + k)`: the closed loop is Model 4.7 with
+  `βλ_effort/(λ_effort + βτ_m)` in place of `β`, so CT-12 and CT-13 hold with
+  `k/(1 + k)` in place of `k`, and one start can recover under one rule and
+  collapse under the other (`a = 1`, `k = 3`, CT-12's `γ = 1`, `x_0 = 0.3`,
+  `s_0 = θ_0 = 1.2^{1/4}`: CT-12 (c) holds for `u_my`, and CT-12 (b) holds for
+  `u*`, since `(3/4)·1.2 = 0.9 < a`). The instance is written in one time
+  unit: `F_req = −∂_xE_model` is not a drift and `1 + k` adds a number to a
+  rate, so a change of time unit maps `k`, not `k/(1 + k)`, as a rate. Proof:
+  `∇AL(0) = −BᵀG_regF_req = −λ_effort u_my`; `λ_effortZ⁻¹ ⪯ I`, and
+  `|λ_effortZ⁻¹v| = |v|` only if `BᵀG_regBv = 0`; if `BᵀG_regBu_my = 0`, then
+  `G_reg^{1/2}Bu_my = 0` and
+  `λ_effort|u_my|² = ⟨G_reg^{1/2}Bu_my, G_reg^{1/2}F_req⟩ = 0`.
+- (c) Which rule runs is declared. The action of the core is `u*`
+  (Result 2.5). A worked model may declare another rule, and names it:
+  Model 4.7 declares the myopic rule, and so do the models of Part H, there.
+  A result proved with one rule is a result about the other only through (a),
+  with its demand: with that demand, each result of Model 4.7 (and of the
+  models of Part H that run its rule) is, unchanged, a result about the
+  control law for a demand that the model state moves (Model 4.7's `s`, `θ`);
+  in the instance of (b), CT-12 and CT-13 hold with `k/(1 + k)`. `DECLARED`
+  (a reading of Definitions 2.1 and 2.10 and of (a), (b)).
+- (d) A rule that looks beyond one step is another object, declared with its
+  criterion; Part H gives one, after its Result H.11. `DECLARED` (a pointer).
 
 ## 3. Efficacy
 
@@ -860,7 +1376,7 @@ pairing is kept in both arms, the noise changes with it.
   `Γ_T = ½(x_0² − ε)(e^{−2T} − e^{−2(1+η)T})`, with the sign of `x_0² − ε` at
   every horizon; `V(x) = x² − x/2`, `x_0 = 1`, `ε = ½`, `η = 1` gives `Γ_T > 0`
   before `T* = ln((1 + √5)/2)` and `Γ_T < 0` after.
-- (g) A uniform paired speed-up only rescales time:
+- (g) With `A = 0`, a uniform paired speed-up only rescales time:
   `Γ_T = E V(x^0_T) − E V(x^0_{(1+η)T})`.
 
 **Result 3.4 (`P_cat` is the short-time efficacy rate).** `PROVED` in
@@ -913,7 +1429,8 @@ Declared model; v1.2 Ch 3. Noiseless base with `B = I`: `q̇ = (A − G)∇J(q) 
 - With the declared cost `½⟨u, G⁻¹u⟩` and `G` constant `≻ 0`, holding `q̄`
   costs `½⟨∇J, G∇J⟩(q̄) + ½⟨A∇J, G⁻¹A∇J⟩(q̄)`; with `A = 0` and `J` quadratic
   with Hessian `H`, it is a multiple of `|q̄ − q*|²` for every `q̄` iff
-  `HGH = 2kI`. `PROVED` in CT-01 (b) · level 2.
+  `HGH = 2kI`. `PROVED` in CT-01 (b) · level 2; the holding cost · level 1
+  (Lean, `formal-framework/lean/GtpaHoldResonanceWell.lean`, since v2.3).
 - `D_met` (v1.2 Thm 3.1) is a declared mismatch cost, on declared spaces and
   with a declared distance; until these are declared it is a label
   (GTPA-C0005, ledger, ADMITTED MET). A mismatch `e_D` built from the
@@ -969,8 +1486,9 @@ convex safe zone `U`, with `O → 0` at its edge; `V_eff := E_H − μ ln O`, `�
   bounded convex `U`, the distance to the edge gives exactly one minimizer
   (the flows need a `C¹` gradient, which it need not have). `PROVED` in CT-02
   · level 2.
-- A warning case: a convex zone with the margin
-  `O = (1 − q_est²) exp(5q_est²/2)`, which is not log-concave, gives two
+- A warning case (CT-03: `d = 1`, `G_model = M_cog = 1`, `μ = 1`, `y* = 0`): a
+  convex zone with the margin `O = (1 − q_est²) exp(5q_est²/2)`, which is not
+  log-concave, gives two
   minimizers `(±1/√2, 0)` and a saddle. `PROVED` in CT-03 · level 2.
 - v1.2's three conditions are not necessary: one attractor also arises with a
   singular `G_model` or on a non-convex zone (the distance to a closed
@@ -1012,7 +1530,15 @@ the spectrum of `H` nor the other way round. `DECLARED`; B-07 `PROVED` · level
   derivative (zero only if that coefficient is); the first-order base,
   linearized at a nondegenerate minimum, has no preferred positive frequency
   unless a circulating part is present; Def 7.2's `Z ⪰ λ_effort I` is a fixed
-  matrix, not a frequency response. `PROVED` in B-08 · level 2.
+  matrix, not a frequency response. `PROVED` in B-08 · level 2; the first
+  clause · level 1 (Lean, `formal-framework/lean/GtpaHoldResonanceWell.lean`,
+  since v2.3; B-08 (a), with positive coefficients of the second derivative
+  and of the state and a coefficient of the first derivative `≥ 0`): at
+  every positive frequency the modulus of that ratio, in the closed form
+  that B-08 (a) derives from the equation (that step stays at level 2), is
+  at least the coefficient of the first derivative, it equals it exactly at
+  the mode's own frequency, and it is then zero exactly when that
+  coefficient is.
 
 **Model 4.4 (A move with zero rate at both ends).** Declared model; v1.2 §7.4. A
 second-order model, `q̈ = u` on `[0, T]`, from `q = q̇ = 0` to `q = D > 0`,
@@ -1034,6 +1560,53 @@ second-order model, `q̈ = u` on `[0, T]`, from `q = q̇ = 0` to `q = D > 0`,
   and brakes on `(4 − t_1, 4)`, with `t_1 ≈ 0.30`: the zero phase covers
   about 85% of the horizon (cost `≈ 0.557`). `PROVED` in the remark after
   CT-07 · level 2.
+- First order, for comparison (added in v2.3 from the same note, FA-1 (b)).
+  Replace the model by `q̇ = aq + u` on `[0, T]`, with a constant rate `a`,
+  from `q = 0` to `q = D > 0`, with measurable `u`, `∫_0^T|u| < ∞` (square
+  integrable where a quadratic term enters), cost `∫|u|` and no cap; nothing
+  has to be at rest at `T`.
+  - (i) With `a = 0`, every action with `u ≥ 0` that reaches `D` costs
+    exactly `D`: a pulse and a constant rate tie. With cost
+    `∫(|u| + ½λ_effort u²)`, the constant rate `u ≡ D/T` is the unique
+    minimizer.
+  - (ii) With `a ≠ 0`, the infimum of the cost is `De^{−aT}` if `a > 0`,
+    with the whole push at the start (the base carries the push away and
+    amplifies it), and `D` if `a < 0`, with the whole push at the end (the
+    base pulls back a push made earlier). It is not attained: pushes
+    concentrated ever nearer that end approach it, an impulse there, outside
+    this class, attains it, and no admissible action does. For `a > 0`,
+    pushes concentrated near `T` cost nearly `D`, `e^{aT}` times the
+    infimum. With `T = 2` and `D = 1` the infimum is `e^{−2} ≈ 0.135`, `1`
+    and `e^{−1} ≈ 0.368` for `a = 1`, `−1` and `½`, against `0.313`, `2.31`
+    and `0.582` for the constant rate `u ≡ aD/(e^{aT} − 1)`.
+  - (iii) For every `a`, each action that changes sign costs strictly more
+    than some action that does not: its absolute value, rescaled to reach
+    `D`. There is no braking.
+
+  `PROVED` here (`D = ∫_0^T e^{a(T−t)}u(t) dt ≤ ∫_0^T e^{a(T−t)}|u(t)| dt ≤
+  max_t e^{a(T−t)}·∫|u|`; the first step is strict when `u` changes sign;
+  with `a = 0` the second is an equality, and `∫u² ≥ D²/T`, with equality iff
+  `u ≡ D/T`; with `a ≠ 0` the second is strict unless `|u|` vanishes off the
+  end where `e^{a(T−t)}` is largest, so for every admissible `u`; for
+  `a > 0`, a push `u ≥ 0` made in a final stretch costs at most `D`, since
+  `e^{a(T−t)} ≥ 1`, and at least `D` over the largest `e^{a(T−t)}` on the
+  stretch)
+  · level 2 for (i) and (ii) (FA-1 (b); checked by machine on 2026-10-28,
+  with 500 feasible perturbations that never lower the cost and a linear
+  program for `a = 1`, `−1` and `½`, and again on 2026-11-08; the factor
+  `e^{aT}`, not in the note, symbolically on 2026-11-08); (iii), and that no
+  admissible action attains the infimum · level 4 (written here; (iii) for
+  `a ≠ 0` and the infimum's not being attained are not in the note); both
+  checked by machine on 2026-11-08 on random actions for `a = 1`, `−1`, `½`
+  and `0` (level 2).
+
+  So, in these models, the three-phase shape of the bullet above appears
+  with second order, rest at both ends and payment by size, with a cap
+  (CT-07) or with the quadratic term of the Remark; under quadratic effort
+  there is no zero phase (CT-06); and in first order, with no rate to bring
+  back to zero, there is no braking ((iii)). Which of these features the
+  shape needs is not separated here. `DECLARED` (a reading of CT-06, CT-07,
+  the Remark and this bullet; no new result).
 - Recovery: `η_regen ∈ [0, 1]` is a declared parameter of the running cost of
   any agent; for a declared scalar rate `P` (v1.2's `<F, v>`) the cost is
   `P⁺ − η_regen P⁻`, and no barrier enters it. `DECLARED`; CO-09 (a), (b)
@@ -1100,7 +1673,66 @@ model.
   enters neither the bound nor this infimum.
   The bound is the computation of U-13 (b), `|q̇ + J'|² = |q̇ − J'|² +
   4q̇J'(q)`. `PROVED` in the note, AB-5 (d) · level 2 (recomputed by machine
-  on 2026-10-13).
+  on 2026-10-13); the bound · level 1 (Lean,
+  `formal-framework/lean/GtpaHoldResonanceWell.lean`, since v2.3), for `C¹`
+  paths and a `J` with a continuous derivative, on any interval `[0, T]` and
+  for every such `J`, not only on the declared well; the infimum stays at
+  level 2.
+- Threshold by accumulation (added in v2.3 from the research note
+  `notas/reflexiones/umbral-por-acumulacion.md`, UA-1 to UA-3, whose IDs are
+  cited; adjudicated result by result on 2026-11-08). Declared model: the
+  base with `n = 1`, `A = 0`, `G = 1`, `Σ = √(2ε)` and a constant slope,
+  `J(q) = −vq` with `v > 0`, so `dq = v dt + √(2ε) dW` from `q_0 = 0`; a
+  threshold `q_th > 0`, `D := (−∞, q_th)` and `τ_D` as in U-13 (a). This `J`
+  has no minimum, so neither the well above nor U-13 (b) applies. No action
+  is taken (the lift is off, `η = 0`), and a lens `Π_s(q) := sq` with
+  `0 < s ≤ 1` (Definition 2.1, in the linear form of Model 4.7) sees the
+  drift as `sv`; the agent expects the crossing when its image `sq` reaches
+  `q_th`. With a leak, `J(q) = −vq + ½kq²` with `k > 0`, so
+  `dq = (v − kq)dt + √(2ε) dW`: up to a constant, U-15's toy with `γ = 1` in
+  `q − v/k`. `v`, `q_th` and `k` carry no unit, and no time scale is
+  declared for `t`; an application declares them (U-01; Definition 1.2,
+  UNITS). `DECLARED` (the model of the note's §2).
+  - (a) `τ_D` has the inverse Gaussian law with mean `q_th/v` and shape
+    `q_th²/(2ε)`: `E[τ_D] = q_th/v` for every `ε > 0`, as without noise
+    (`q(t) = vt`), and the variance of `τ_D` is `2εq_th/v³`. More noise does
+    not make the crossing later on average; it spreads it, earlier on some
+    paths and later on others. `STANDARD_FACT` (the mean: Wald's identity,
+    by optional stopping of `q_t − vt` at `τ_D`, with
+    `E[τ_D] ≤ q_th/v < ∞` and `q_{τ_D} = q_th`; Wald 1944 for sums; the law:
+    Chhikara–Folks 1989, ch. 2–3) · level 3 (UA-1); the mean and the
+    variance recomputed by machine on 2026-10-28, by Monte Carlo in three
+    cases (level 2). `q` first reaches `q_th` at the one time `τ_D`
+    (U-13 (a)), however slowly it built up: whatever a model attaches to
+    that first arrival comes at once. `DECLARED` (a reading of U-13 (a)).
+  - (b) A lens that discounts the drift: the crossing the agent expects comes
+    at `q_th/(sv)`, `1/s` times `E[τ_D]`, later than the real mean when
+    `s < 1`. If the agent also read the threshold through the lens, as
+    `sq_th`, the expected time would be `q_th/v`, with no delay: the delay
+    comes from reading the drift through the lens and the threshold without
+    it. `PROVED` here ((a) for the image `sq`, with drift `sv` and noise
+    `s√(2ε)`, since the mean does not depend on the noise; and
+    `sq_th/(sv) = q_th/v`) · level 2 (UA-2; the first sentence recomputed
+    by machine on 2026-10-28 for `s = ½` and on 2026-11-08 for every `s`,
+    the second on 2026-11-08).
+  - (c) With the leak. Without noise, `q(t) = (v/k)(1 − e^{−kt}) < v/k` for
+    every `t ≥ 0`, so no threshold `q_th > v/k` is reached (`τ_D = ∞`).
+    `PROVED` here (`q` solves `q̇ = v − kq`, `q(0) = 0`) · level 2 (UA-3;
+    recomputed by machine on 2026-10-28 for `v = 1`, `k = ½`, and
+    symbolically on 2026-11-08); in `q − v/k` this is U-15 (a).
+    With noise the threshold is reached: since `e^{J/ε} → ∞` at `−∞` and
+    `e^{−J/ε}` is integrable there,
+    `E[τ_D] = ε⁻¹ ∫_0^{q_th} e^{J(y)/ε} ∫_{−∞}^{y} e^{−J(z)/ε} dz dy` is
+    finite (the closed formula of the well bullet above: `STANDARD_FACT`,
+    Karlin–Taylor 1981, ch. 15 · level 3), and it depends on `ε`: with
+    `v = 1`, `k = ½` and `q_th = 2.5 > v/k = 2`, it is about `17.1` at
+    `ε = 0.045` and about `5.3` at `ε = 0.32` (UA-3; the closed formula
+    evaluated by machine on 2026-10-28, level 2). With the leak, the mean of
+    (a) no longer ignores the noise.
+
+  Drift, noise, threshold and lens gain are numbers of the declared model;
+  nothing here says that any person, organism or system has a drift, a
+  threshold or such a lens, or which. `DECLARED`.
 - For constant `A`, `G`: `curl[(A − G)∇J] = (GH − HG) − (AH + HA)`, `H = D²J`;
   curl comes from the circulating part and from a mobility that does not
   commute with the Hessian. `PROVED` in CT-08 (c) · level 2.
@@ -1116,8 +1748,9 @@ norm, `G_reg ≻ 0`).
 - If every `C_ij = 1` and each agent can only scale its own intent, the
   collective reaches one ray; every perturbation `w` leaves a residual
   `≥ |w_⊥|`; full correction needs intents that positively span, which contain
-  some pair with `C_ij < 0`; a lateral push drifts at a constant rate; for a random `w`
-  with a density, full correction has probability `0` (full coherence) or `1`
+  some pair with `C_ij < 0`; a lateral push drifts at a constant rate; when
+  the space of the intents has dimension at least 2, for a random `w` with a
+  density, full correction has probability `0` (full coherence) or `1`
   (positively spanning intents). `PROVED` in CT-10 · level 2.
 - With a declared scalar coherence `C̄ ∈ [c_0, 1]` (for instance the mean of
   the `C_ij`) and declared `Eff, Res ≥ 0` with an upper semicontinuous product
@@ -1225,8 +1858,8 @@ App D. Model 𝔄: territory `ẋ = ax + u`; lens `Π_s(x) = sx`, `s > 0`;
 constitution weight `θ > 0`; `E_model = ½θ²s²x²`, `E_base = ½x²`; running cost
 `½λ_effort u² + βE_model`, minimized (v1.2's "maximizing", pp.56 and 76, is read
 as an erratum: with a quadratic effort term the cost is unbounded above, CT-12
-(e)); myopic action `u = −kθ²s²x`, `k := β/λ_effort`; Class A: `s` and `θ`
-descend `E_model`.
+(e)); myopic action `u = −kθ²s²x`, the myopic rule of Definition 2.10 with
+`k := βτ_m/λ_effort`; Class A: `s` and `θ` descend `E_model`.
 
 - Class A: the model is well posed and Class A holds literally; if `a > 0` and
   `k(s_0θ_0)² < a`, then `E_base → ∞` while `E_model → 0`, from an open set of
@@ -1249,6 +1882,30 @@ descend `E_model`.
   no safety guarantee is proved); the mutability rates of Def D.1; the
   interrupt signal of Ax 11.3 (that a law responds to it is an added
   hypothesis). `DECLARED`.
+- A declared emitter of `S`: the alarm of the detector of Model 4.11
+  (Addition of v2.4, a detector over time) is a declared model of what
+  raises the interrupt signal of Ax 11.3; the bridge and the condition it
+  needs are stated there. `DECLARED`.
+- The time of the myopic step (a correction of v2.3). v2.2.1 wrote
+  `k := β/λ_effort`, one `β` in two places: in the running cost it weighs
+  `E_model` per unit time; in the myopic step (CT-12) it weighs the rate of
+  `E_model`; the two differ by a unit of time. Definition 2.10 writes the
+  step's weight `βτ_m`. This model and Part H take `τ_m` equal to one unit
+  of `t`, so `k = β/λ_effort` as a number, and no number in CT-12, CT-13 or
+  Part H changes. With `τ_m`, `k` is a rate: a change of time unit (one that
+  keeps `S_total` up to a constant factor) maps it as it maps the rate `a`,
+  while `β/λ_effort` alone maps as `a²`. And `τ_m` has a reading as a
+  coefficient: the constant action that minimizes the running cost
+  integrated from the current state over `[0, Δt]`, with `s` and `θ` held,
+  is
+  `−(Δt/2)(β/λ_effort)θ²s²x + O(Δt²)` as `Δt → 0`, so `u` is its first-order
+  term at `Δt = 2τ_m`, not that minimizer at a finite length (with `τ_m` one
+  unit, `a = 1`, `k = 3` and `(sθ)² = 1.2`, the minimizer over `[0, 2]` is
+  about a third of `u`). `DECLARED` (the time); the maps and the
+  first-order coefficient `PROVED` here (by the units of `λ_effort|u|²` and
+  `βE_model`, both costs per unit time; by expanding the integral to second
+  order in `Δt`) · level 2 (recomputed symbolically by machine on
+  2026-11-08).
 
 **Model 4.8 (Start and horizon).** Declared model; v1.2 Ch 11, Ch 6, App G.
 
@@ -1316,6 +1973,182 @@ flow: the Ricci flow `∂_s h = −2 Ric(h)` of the model metric `h` (v1.2's
   `s ≤ t`; the accuracy of the estimate does not supply this (`α = 1`,
   `P_real = P_est ≡ 1`, `c ≡ 2` gives `b(t) = b(0) − t`). `PROVED` (D-04,
   item 2) · level 3.
+- Reserve and inflow (added in v2.3 from the research note
+  `notas/reflexiones/motivacion-y-liquidez.md`, ML-1 to ML-7, whose IDs are
+  cited; adjudicated result by result on 2026-11-02). On the Budget above,
+  write `b_0 := b(0) > 0` and the inflow `ι(t) := αP_real(t)`, where `P_real`
+  is the realized result (Result 3.4's `P_cat` on the realized motion, D-04's
+  `P_cat_real`, or any declared result) and is declared `≥ 0` (a `P_cat` can
+  be negative, Definition 3.1; that case is not treated), and `α > 0` is
+  constant (except in the second declaration of Feedback inflow (a), where
+  `α(t) ≥ 0` varies and `0` is absorbing), so `ι ≥ 0`. The spending
+  `c(t) ≥ 0` is a declared running cost, the integrand of `S_total`
+  (Definition 2.9), for instance the effort `λ_effort|u|²` of an action held
+  over time (Definition 2.4). `ι` and `c` are locally integrable.
+  Persistence on `[0, T]` is `b > 0` there, and persistence is persistence on
+  every `[0, T]`; collapse is `b` reaching `0` at a finite time, where the
+  model stops; growth is `b → ∞`. The cumulative deficit is
+  `D_b(s) := ∫_0^s (c − ι)`, so `b(s) = b_0 − D_b(s)`; the minimum reserve is
+  `b*(T) := max_{0≤s≤T} D_b(s) ≥ 0`, and `b*_∞ := sup_{s≥0} D_b(s)`. A
+  spending rule holds a declared `c` over a dry stretch `[t_1, t_1 + T_dry]`,
+  where `ι = 0`, with `c` independent of `ι` and `b` there; an inflow rule
+  makes `ι(t)` depend on earlier results, a feedback (Feedback inflow
+  declares a linear one). `b`, `ι` and `c` carry no unit, and no time scale
+  is declared for `t`; an application declares its units and time scale
+  (U-01; Definition 1.2, UNITS). They have no physical reading (Definition
+  1.5): they are not energy, metabolism or money. `DECLARED` (ML-1).
+  - (a) Persistence on `[0, T]` holds iff `b_0 > b*(T)`. The minimum reserve
+    is not attained: with `b_0 = b*(T)`, `b` reaches `0` where `D_b` is
+    maximal. This is the Budget's condition written with the maximum (`D_b`
+    is continuous and attains its maximum on `[0, T]`). `PROVED` (D-04,
+    item 2) · level 3 (ML-3 (a)).
+  - (b) Dry stretch. If `ι = 0` on `[0, T_dry]`, then
+    `b*(T_dry) = ∫_0^{T_dry} c`, which is `cT_dry` for a constant `c`.
+    `PROVED` here (`D_b` does not decrease) · level 4 (ML-3 (b)); for a
+    constant `c`, `b*(T_dry) = cT_dry` · level 2 (recomputed symbolically by
+    machine on 2026-11-02); checked by machine on 2026-11-02 on 1000 random
+    piecewise spendings (level 2). After persistence on `[0, t_1]`, holding
+    the spending over a dry stretch `[t_1, t_1 + T_dry]` is possible iff
+    `b(t_1) > ∫_{t_1}^{t_1+T_dry} c`; the condition uses only the reserve on
+    entry and the spending of the stretch. `PROVED` here ((a) with `t_1` as
+    origin) · level 4 (ML-3 (d)).
+  - (c) In general, the net deficit gives a bound that is necessary and not
+    sufficient: `b*(T) ≥ max(0, D_b(T))`, with equality iff
+    `D_b(s) ≤ max(0, D_b(T))` for every `s ≤ T`; when `D_b(T) ≥ 0`, that is
+    `∫_s^T (c − ι) ≥ 0` for every `s`: from any time on, what is left to
+    spend is not less than what is left to come in. With `c ≡ 1` and `T = 2`:
+    no inflow gives `b*(2) = 2`; inflow `2` on `[1, 2]` gives a net deficit
+    `0` and `b*(2) = 1`; the same inflow on `[0, 1]` gives `b*(2) = 0`, and
+    every positive reserve persists. `PROVED` here
+    (`b*(T) ≥ max(D_b(0), D_b(T))` and `D_b(T) − D_b(s) = ∫_s^T (c − ι)`) ·
+    level 4 (ML-3 (c)); the examples recomputed by machine on 2026-10-14
+    (level 2).
+  - (d) Rate against reserve. With `ι` and `c` constant,
+    `b*(T) = max(0, c − ι)T`. If `ι < c`, the reserve lasts exactly
+    `b_0/(c − ι)`, and persistence on `[0, T]` needs `b_0 + ιT > cT`: one
+    unit of inflow rate is worth `T` units of reserve over the horizon `T`
+    (with `c = 1` and `T = 10`, `ι = 0.5` gives `b*(10) = 5` and `ι = 0.6`
+    gives `4`). Over an infinite horizon, persistence holds iff `ι ≥ c`,
+    whatever `b_0`: no reserve replaces the rate. `PROVED` here
+    (`D_b(s) = (c − ι)s`) · level 2 (ML-4 (a); its examples recomputed by
+    machine on 2026-10-14).
+  - (e) When the inflow comes. Add `ζψ` to the inflow, with `ψ ≥ 0`
+    integrable and `ζ ≥ 0`, and let `s_1` be the first time at which `D_b`
+    reaches its maximum on `[0, T]`. The right derivative of `ζ ↦ b*(T)` at
+    `ζ = 0` is `−∫_0^{s_1} ψ`: inflow that comes before `s_1` saves reserve
+    one for one at first order (with finite amounts the maximum can move and
+    the saving be smaller), and inflow that comes after `s_1` saves nothing
+    on that horizon, for any amount. With a dry stretch `[0, 2]` at `c ≡ 1`
+    followed by inflow `1.5` or `3` on `[2, 10]`, `b*(10) = 2` in both
+    cases: no later rate replaces the reserve. `PROVED` in the note
+    (ML-4 (b)) · level 4; checked by machine on 2026-10-14 on 1000 random
+    cases with the exact derivative, on 500 exact random cases for inflow
+    after `s_1`, and on two examples (level 2).
+  - (f) Uniform inflow. With `c` constant and the same total inflow on
+    `[0, T]`, of mean `ῑ`, the uniform inflow `ι ≡ ῑ` needs the least
+    reserve: `b*_ι(T) ≥ max(0, c − ῑ)T = b*_ῑ(T)`, with equality iff
+    `D_b` under `ι` attains its maximum on `[0, T]` at an end of the
+    interval. `PROVED`
+    here (`b*_ι(T) ≥ max(D_b(0), D_b(T)) = max(0, (c − ῑ)T)`, and under the
+    uniform inflow `D_b` is linear) · level 4 (ML-4 (c)); checked by machine
+    on 2026-10-14 on 2000 random piecewise inflows (level 2).
+  - (g) The reserve depends on `(α, P_real, c)` only through `ι − c`: two
+    declarations that give the same path of `ι − c` (for instance the two of
+    Feedback inflow (a)) give the same `b` at every time, and adding the same
+    integrable function to `ι` and to `c`, with both staying `≥ 0`, leaves
+    `b` unchanged. So `b` alone separates neither inflow from spending nor
+    one inflow rule from another; that needs `P_real`, `α` or `c` observed
+    apart. `PROVED` here (`b(t) = b_0 + ∫_0^t (ι − c)`) · level 2 (ML-7 (a);
+    the two declarations integrated by machine on 2026-10-14).
+  - (h) Neither rule dominates the other: over an initial dry stretch only
+    the reserve counts ((b), (e)), and over an infinite horizon with constant
+    rates only the rate counts ((d)); the exchange rate between inflow rate
+    and reserve goes from `0` to `∞` with the horizon and the timing.
+    `PROVED` here from (b), (d) and (e) · level 4 (ML-7 (c)); that neither rule
+    dominates is a reading of these results, `DECLARED`.
+
+  Reserve, inflow, spending, rule and threshold are numbers and rules of the
+  declared budget; nothing here says that any person, organism or firm has a
+  reserve, an inflow or a spending, or which. The values of `c` and `α`,
+  and those of Feedback inflow's `ι_c` and `ρ`, are declared, not
+  estimated. `DECLARED`.
+- Feedback inflow (added in v2.3 from the same note, ML-2, ML-5 and ML-6).
+  On the Reserve and inflow bullet:
+  - (a) A declared linear feedback: `c > 0` constant, `ι_c > 0`, `ρ > 0`,
+    `ι_0 ≥ 0`, and `ι' = ρ(ι − ι_c)` while `ι > 0`, with `0` absorbing:
+    `ι(t) = max{0, ι_c + (ι_0 − ι_c)e^{ρt}}` (the `max` is not needed when
+    `ι_0 ≥ ι_c`). Above `ι_c` recent inflow raises the inflow, below it
+    lowers it; `ι_c` is an unstable equilibrium. The comparison without
+    feedback is `ι ≡ ι_0` (`ρ = 0`). Two declarations give this `ι`: with
+    `α > 0` fixed, `P_real' = ρ(P_real − P_c)`, `P_c > 0` and `ι_c = αP_c`
+    (the results feed themselves); with `P_real ≡ P̄ > 0` fixed,
+    `α' = ρ(α − α_c)`, `α_c > 0` and `ι_c = α_cP̄` (the conversion rises when
+    recent inflow exceeds `ι_c`). In both, `0` is absorbing (for `P_real` or
+    for `α`); in the second, with `ι_0 < ι_c`, `α` reaches `0` at the `t_0`
+    of (b) and stays there. `DECLARED` (ML-2 (a), (b)).
+  - (b) Threshold between collapse and growth. Let `Λ(x) := x − 1 − ln x`,
+    positive on `(0, 1)`. Under (a): (i) if `ι_0 > ι_c` and `ι_0 ≥ c`,
+    persistence holds with every reserve and `b → ∞`; (ii) if
+    `ι_c < ι_0 < c`, persistence holds iff
+    `b_0 > b*_∞(ι_0) = ((c − ι_c)/ρ)Λ((ι_0 − ι_c)/(c − ι_c))
+    = [(c − ι_c)ln((c − ι_c)/(ι_0 − ι_c)) − (c − ι_0)]/ρ`, and then
+    `b → ∞`; otherwise collapse comes at the first root of `D_b(s) = b_0`,
+    no later than `s* := ln((c − ι_c)/(ι_0 − ι_c))/ρ`, the time at which
+    `ι = c` and `b` is lowest; (iii) if `ι_0 < ι_c`, collapse comes with
+    every reserve: the inflow stops at `t_0 := ln(ι_c/(ι_c − ι_0))/ρ` after a
+    total `(ι_c ln(ι_c/(ι_c − ι_0)) − ι_0)/ρ`, and `b' = −c` from then on;
+    (iv) if `ι_0 = ι_c`, the inflow is constant and persistence holds iff
+    `ι_c ≥ c`. With `ι_c < c`, the boundary in the plane `(ι_0, b_0)` is the
+    curve `b_0 = b*_∞(ι_0)`, `ι_c < ι_0 < c`: it has the line `ι_0 = ι_c` as
+    a vertical asymptote (`b*_∞` grows like
+    `((c − ι_c)/ρ)ln(1/(ι_0 − ι_c))` as `ι_0 ↓ ι_c`), it reaches `0` at
+    `ι_0 = c`, and its slope is `db*_∞/dι_0 = −(c − ι_0)/(ρ(ι_0 − ι_c))`:
+    a unit of initial inflow is worth much reserve near the threshold and
+    none at `c`. With `ι_c ≥ c`, the boundary is the line `ι_0 = ι_c`. With
+    `c = 1`, `ι_c = 0.5`, `ρ = 0.5` and `ι_0 = 0.6`:
+    `b*_∞ = ln 5 − 4/5 ≈ 0.80944` and `s* = 2 ln 5`. `PROVED` in the note
+    (ML-5) · level 2 (the closed forms, the limits and the slope recomputed
+    symbolically, and the partition checked by integration on a grid and on
+    random parameters, by machine on 2026-10-14).
+  - (c) One way to obtain (a). Let the results follow the action with a
+    delay, `τ_rP_real' = A_r − P_real` (`τ_r > 0`), and the action follow
+    recent results above a floor, `A_r = k_r(P_real − P_f)` (`k_r > 1`,
+    `P_f > 0`), with `α > 0` fixed and `P_real(0) ≥ 0`. While
+    `P_real ≥ P_f`, `ι = αP_real` obeys (a) with `ρ = (k_r − 1)/τ_r` and
+    `ι_c = αk_rP_f/(k_r − 1)`. `PROVED` in the note (ML-2 (c)) · level 2 (the
+    reduction recomputed symbolically by machine on 2026-10-14).
+    Below `P_f` (with `A_r = 0`) the inflow decays without reaching `0` and
+    its total is finite, so (b) (i), (ii) and (iv) hold as stated, and of
+    (iii) the conclusion holds (collapse with every reserve), not its
+    formulas. `PROVED` in the note (ML-2 (c)) · level 4; integrated by
+    machine in three cases on 2026-10-14 (level 2).
+  - (d) With and without feedback. The same initial inflow over an infinite
+    horizon, against `ι ≡ ι_0`: the feedback persists and the fixed inflow
+    collapses iff `ι_c < ι_0 < c` and `b_0 > b*_∞(ι_0)`; the fixed inflow
+    persists and the feedback collapses iff `c ≤ ι_0 < ι_c`; both persist if
+    `ι_0 ≥ c` and `ι_0 ≥ ι_c`; both collapse in every other case. When both
+    collapse, the feedback collapses no later if `ι_0 ≤ ι_c`, and no earlier
+    if `ι_0 > ι_c`. The same mean inflow `ῑ` over a fixed horizon `T`: the
+    feedback never needs less reserve than the uniform inflow of that mean
+    (Reserve and inflow (f)); if the inflow rises (`ι_0 > ι_c`), it needs
+    strictly more iff `ι_0 < c < ι(T)`, and then the reserves with
+    `max(0, c − ῑ)T < b_0 ≤ b*_∞(ι_0)` persist on `[0, T]` with the
+    uniform inflow and collapse before `T` with the feedback; if it falls
+    (`ι_0 ≤ ι_c`), it needs the same reserve on `[0, T]`, and the difference
+    comes after `T`. `PROVED` in the note (ML-6 (a), (b)) · level 2
+    (recomputed by machine on 2026-10-14).
+  - (e) A dry stretch first. If a declared dry stretch of length `T_dry`
+    (spending `c`, no inflow) leaves the inflow at `ι_1`, and (a) holds from
+    then on (the stretch and `ι_1` are declared apart: `0` is absorbing in
+    (a), so the return to `ι_1` does not follow from it), persistence needs a
+    reserve on entry larger than `cT_dry + b*_∞(ι_1)`, with
+    `b*_∞(ι_1) := 0` if `ι_1 ≥ c` and `ι_1 ≥ ι_c`; if `ι_1 < ι_c`, or
+    `ι_1 = ι_c < c`, it is impossible with any reserve (with `c = 1`,
+    `ι_c = 0.5`, `ρ = 0.5` and `T_dry = 2`: `ι_1 = 0.6` needs more than
+    `2.8094`; `ι_1 = 0.4` collapses even with a reserve of `50`). `PROVED`
+    in the note (ML-6 (c), from Reserve and inflow (b) and Feedback inflow
+    (b)) · level 4; its example recomputed by machine on 2026-10-14
+    (level 2).
 - Opportunity function: `Ω(x) := |∇J_est(x)|² · Sensitivity(x)` (Def 3.3) is a
   definition once `Sensitivity` is declared.
 - Gain: a model may declare its agent as an optimizer of
@@ -1499,6 +2332,202 @@ uncertain coupling and information over time, from the research notes
   conditioning steps, the martingale property and the comparison principle
   at level 3. The channel does not depend on the action: when reading
   depends on acting, as in Part H's Model H.10, nothing here is claimed.
+- Addition of v2.4, a look and its threshold (from the research note
+  `notas/reflexiones/modo-manual-como-modo-meta.md`, MM-3 (b) and (c), whose
+  IDs are cited; adjudicated result by result on 2026-12-13). The target is
+  `F_{χ(τ)}` of the variants above, written `F_χ`, with the mode
+  `χ ∈ {−1, 1}` fixed (`ν = 0`) and hidden; `I₁` is an information, and
+  `p := P(χ = 1 | I₁)` and `m := 2p − 1 = E[χ | I₁]` (the estimate) are
+  given on it. A look is one more observation `Y_L := χW_L`, with
+  `W_L ∈ {−1, 1}` independent of `(χ, I₁)`, `P(W_L = 1) = (1 + ζ)/2` and
+  `ζ ∈ [−1, 1]` known (its reliability); `I₂ := I₁ ∨ σ(Y_L)`, and the
+  decision is that of the first bullet. `DECLARED`.
+  - (a) The gain of a look, given `I₁`, as the `g` of the Scope bullet below:
+    `g(m, ζ) := E[AL_F(u₁) − AL_F(u₂) | I₁]`, is
+
+    ```text
+    g(m, ζ) = (κ_F/8) ζ²(1 − m²)² / (1 − ζ²m²)   for |ζm| < 1 ,
+    ```
+
+    and `g = 0` for `|m| = 1`. It is largest at `m = 0`, where
+    `ĝ := g(0, ζ) = κ_Fζ²/8`. If `κ_F = 0`, then `g = 0` for every `m`; the
+    strict statements that follow take `κ_F > 0`. For `ζ ≠ 0` it falls
+    strictly as `|m|` grows;
+    it is `0` for `ζ = 0` (a blind look) and at `|m| = 1` (the estimate is
+    already certain, and no observation moves it); for `|m| < 1` it rises
+    with `|ζ|`. Proof: by the gain above, applied under `P(· | I₁)`,
+    `g = ½κ_F E[(p₂ − p₁)² | I₁]`,
+    which is `(κ_F/8)E[(m₂ − m)² | I₁]` with `m₂ := 2P(χ = 1 | I₂) − 1`
+    (`p₁ = p`). By Bayes, for the two values `Y_L = ±1` (the signs taken
+    together), `P(Y_L = ±1 | I₁) = (1 ± ζm)/2` and `m₂ = (m ± ζ)/(1 ± ζm)`,
+    so `m₂ − m = ±ζ(1 − m²)/(1 ± ζm)` and
+    `E[(m₂ − m)² | I₁] = ½ζ²(1 − m²)²[1/(1 + ζm) + 1/(1 − ζm)]
+    = ζ²(1 − m²)²/(1 − ζ²m²)`.
+    With `x := m²`, `ζ² ≤ 1` and `x < 1`,
+    `∂_x g = (κ_F/8)ζ²(1 − x)(ζ²(1 + x) − 2)/(1 − ζ²x)² ≤ 0`, strictly for
+    `ζ ≠ 0`, and `∂_{ζ²} g = (κ_F/8)(1 − x)²/(1 − ζ²x)² > 0`. `PROVED` here ·
+    level 3 (MM-3 (b); the formula recomputed by machine on 2026-10-30 and
+    read by an independent AI context; by exact enumeration again on
+    2026-12-13).
+  - (b) The threshold. A look costs a certain `c ≥ 0`, known on `I₁`, added
+    to the cost and not changing the policy (as `c_o` above and `c` in the
+    Scope bullet below). Looking beats acting on `I₁` if and only if
+    `g(m, ζ) > c`, that is, if and only if `ĝ > c` and `m² < x_b(ζ, c)`,
+    where
+
+    ```text
+    x_b(ζ, c) := [2ĝ − cζ² − (4ĝc(1 − ζ²) + c²ζ⁴)^{1/2}] / (2ĝ)
+    ```
+
+    (`x_b = 1` for `c = 0`). Write `m_b := x_b^{1/2}`: at `|m| = m_b` looking
+    ties with acting on `I₁`. Example: `κ_F = 2`, `ζ = 4/5`, `c = 1/20` give
+    `ĝ = 4/25`, `x_b = 11/20`, `m_b ≈ 0.742`. Proof:
+    `g − c = f(m²)/(1 − ζ²m²)` with
+    `f(x) := ĝ(1 − x)² − c(1 − ζ²x) = ĝx² − (2ĝ − cζ²)x + ĝ − c`,
+    convex, with `f(1) = −c(1 − ζ²) ≤ 0`. If `ĝ ≤ c`, then `f(0) ≤ 0` and
+    `f ≤ 0` on `[0, 1]`: no look pays. If `ĝ > c`, then `f(0) > 0`, and the
+    smaller root of `f` lies in `(0, 1]`: it is `x_b`, the discriminant
+    being `4ĝc(1 − ζ²) + c²ζ⁴`; and `f > 0` below it. `PROVED` here · level 3
+    (MM-3 (c); the threshold recomputed by machine on 2026-10-30 and read by
+    an independent AI context; the example exactly on 2026-12-13).
+
+  The reliability and the cost of a look are numbers of the declared model;
+  nothing here says that any person, organism or system looks, or what a
+  look costs. `DECLARED`.
+
+- Addition of v2.4, a detector over time (from the research notes
+  `notas/reflexiones/modo-manual-como-modo-meta.md`, MM-4 (d), and
+  `notas/reflexiones/conexiones-de-lo-declarado.md`, CX-1, whose IDs are
+  cited; adjudicated result by result on 2026-12-13). The mode `χ` is fixed
+  (`ν = 0`) with `P(χ = 1) = p₀ ∈ (0, 1)` in place of `(½, ½)`, so that `p₀`
+  is the true law and the estimate `p₀` is calibrated. A free channel,
+  watched at no cost, `dY_d = ½ϱ_d^{1/2}χ dt + dW_d` with `Y_d(0) = 0`, has
+  its own signal per unit time `ϱ_d > 0` and a Brownian motion `W_d`
+  independent of `χ` (a channel with known levels `y₋ < y₊` and noise `σ_o`
+  is this one for `(Y − ½(y₊ + y₋)t)/σ_o`, with `ϱ_d = (y₊ − y₋)²/σ_o²`).
+  Put `ℱ^d_t := σ(Y_d(r) : r ≤ t)`, `Λ₀ := ln(p₀/(1 − p₀))` and
+  `Λ_t := Λ₀ + ϱ_d^{1/2}Y_d(t)`; a level `Λ* < Λ₀`, with `d := Λ₀ − Λ*`; the
+  alarm time `τ_Λ := inf{t ≥ 0 : Λ_t ≤ Λ*}`; and, for a declared horizon
+  `T ∈ (0, ∞]`, the alarm `{τ_Λ ≤ T}`. The policy reads `Λ` only at the
+  alarm; in (d), `I₁` is `ℱ^d_{τ_Λ ∧ T}` on `{τ_Λ ≤ T}`, the whole history
+  up to the alarm, which holds all the policy reads. `DECLARED`.
+  - (a) The law. Given `χ = −1`, `Λ_t` has drift `−ϱ_d/2` and variance `ϱ_d`
+    per unit time, so `q := Λ₀ − Λ_t` is the process of Model 4.5's
+    Threshold by accumulation with `v = ϱ_d/2`, `ε = ϱ_d/2` and
+    `q_th = d`, and `τ_Λ` is its `τ_D`. By (a) of that bullet, `τ_Λ < ∞`
+    almost surely, with the inverse Gaussian law of mean `2d/ϱ_d`, variance
+    `8d/ϱ_d²` and shape `d²/ϱ_d`, and
+
+    ```text
+    P(τ_Λ ≤ T | χ = −1) = IG(ϱ_dT; d) ,
+    IG(x; d) := Φ_N((x/2 − d)/x^{1/2}) + e^{d} Φ_N(−(x/2 + d)/x^{1/2}) ,
+    ```
+
+    with `Φ_N` the standard normal cdf and `IG(∞; d) := 1`. So the
+    probability of an alarm by `T` depends on `(ϱ_d, T, d)` only through
+    `(ϱ_dT, d)`. `STANDARD_FACT` (UA-1: the law; Chhikara–Folks 1989,
+    ch. 2–3) · level 3; the cdf, the mean, the variance and the
+    identification `v = ε = ϱ_d/2`, `q_th = d`, recomputed by machine on
+    2026-12-13 (level 2).
+  - (b) The false alarm. For every `T ∈ (0, ∞]`,
+    `P(τ_Λ ≤ T | χ = 1) = e^{−d} IG(ϱ_dT; d)`. In particular, for `T = ∞`
+    the alarm is false with probability `e^{−d}`, and the delay of an alarm,
+    when it comes, has the same law under both modes: mean `2d/ϱ_d` and
+    variance `8d/ϱ_d²`. Proof: over any partition, the ratio of the Gaussian
+    densities of the increments of `Y_d` under the drifts `±½ϱ_d^{1/2}` is
+    `exp(ϱ_d^{1/2}Y_d(t)) = e^{Λ_t − Λ₀}`; so `Λ_t` is the log-odds of
+    `P(χ = 1 | ℱ^d_t)` (posterior odds are prior odds times this ratio), and
+    `e^{Λ_t − Λ₀}` is the density of the law of `Y_d` given `χ = 1` with
+    respect to its law given `χ = −1` on `ℱ^d_t`, a martingale under the
+    latter. For finite `T`, the event `{τ_Λ ≤ T}` is in `ℱ^d_{τ_Λ ∧ T}`, and
+    `Λ_{τ_Λ} = Λ*` by continuity of paths, so by optional sampling
+    `P(τ_Λ ≤ T | χ = 1) = E[e^{Λ* − Λ₀} 1_{τ_Λ ≤ T} | χ = −1]
+    = e^{−d} P(τ_Λ ≤ T | χ = −1)`. Letting `T → ∞` gives `T = ∞`, and
+    differentiating in `T` gives the same law of the delay. `PROVED` here
+    · level 3 for the probability `e^{−d}` and the delay under `χ = −1` at
+    `T = ∞` (MM-4 (d); the proof written here is not the one read); level 2
+    for finite `T` and for the delay under `χ = 1` (CX-1 (ii), (v), (vi);
+    recomputed by machine on 2026-12-13).
+  - (c) The alarm and its precision. With `p* := e^{Λ*}/(1 + e^{Λ*})`,
+
+    ```text
+    P(τ_Λ ≤ T) = ((1 − p₀) + p₀e^{−d}) IG(ϱ_dT; d) ,
+    P(χ = 1 | τ_Λ ≤ T) = p*   for every T and ϱ_d .
+    ```
+
+    When the alarm comes, the calibrated estimate is exactly the level
+    `Λ*`; it does not depend on `T` or on the signal. Proof: total
+    probability and Bayes from (a) and (b):
+    `p₀e^{−d}/(p₀e^{−d} + 1 − p₀) = e^{Λ₀ − d}/(1 + e^{Λ₀ − d})`. `PROVED`
+    here · level 3 for `T = ∞` (MM-4 (d)), level 2 for finite `T` (CX-1
+    (iii), (iv); recomputed by machine on 2026-12-13, with a Monte Carlo on
+    the channel at real levels, which tests the Bayesian step).
+  - (d) What an alarm calls for. At the alarm `m = 2p* − 1 = tanh(Λ*/2)`.
+    Take a look `(ζ, c)` with `ĝ > c > 0` as in the previous bullet, and
+    `Λ_b := ln((1 + m_b)/(1 − m_b))`. Looking at the alarm beats acting on
+    it if and only if `|Λ*| < Λ_b`, and ties at `|Λ*| = Λ_b`; that is, if
+    and only if `d_b < d < Λ₀ + Λ_b`, with `d_b := Λ₀ − Λ_b` and `d > 0`.
+    A level `Λ* = Λ_b` below `Λ₀` exists if and only if `Λ₀ > Λ_b`. Proof:
+    `p* = (1 + tanh(Λ*/2))/2`, and `g` depends on `|m|` and falls with it,
+    with `g = c` at `|m| = m_b` (the previous bullet). By (b), on
+    `{τ_Λ ≤ T}` the density of the law of `Y_d` given `χ = 1` with respect
+    to its law given `χ = −1`, on `ℱ^d_{τ_Λ ∧ T}`, is `e^{Λ* − Λ₀}`, so
+    `P(χ = 1 | ℱ^d_{τ_Λ ∧ T}) = p*` almost surely there and `m` is the
+    number above, whatever the path. `PROVED` here · level 3 for `T = ∞`
+    (MM-4 (d)), level 2 for finite `T` (recomputed by machine on 2026-12-13).
+    The model does not fix `Λ*`: every level with `d_b < d < Λ₀ + Λ_b` calls
+    for a look, and the level used is declared. `DECLARED`.
+  - (e) The range. For a declared horizon `T < ∞` (the deadline) and a
+    declared `h ∈ (0, 1)` (the detection required: a miss of `1 − h` is
+    tolerated), `IG(·; d)` increases strictly from `0` to `1` and decreases
+    strictly with `d`; so `P(τ_Λ ≤ T | χ = −1) ≥ h` if and only if
+    `ϱ_dT ≥ IG⁻¹(h; d)`, where `IG⁻¹(h; d)` is the root in `x` of
+    `IG(x; d) = h` and increases with `d`. With a channel of known levels
+    this is `(y₊ − y₋)T^{1/2} ≥ (IG⁻¹(h; d))^{1/2}σ_o`. For every
+    `d ≥ d_b > 0`, and so for every alarm level at which a look pays and
+    `d_b > 0`,
+    `IG⁻¹(h; d) ≥ IG⁻¹(h; d_b)`: the value at `d_b` is a lower bound of
+    what the channel must supply. Proof:
+    `IG(x; d)` is the cdf of `ϱ_dτ_Λ`, the time change `t ↦ ϱ_dt` giving
+    drift `−½` and variance `1`, with a positive density on `(0, ∞)` and mass
+    `1`; by the strong Markov property, the time to a level at distance
+    `d₂ > d₁` is the time to the nearer one plus an independent time with a
+    positive density on `(0, ∞)`, so `IG(x; d₂) < IG(x; d₁)` for every
+    `x > 0`. `PROVED` here · level 2 (CX-1 (vii);
+    recomputed by machine on 2026-12-13).
+  - (f) The bridge to Model 4.7. The interrupt signal of Ax 11.3 has no
+    emitter in Model 4.7; here it is written `S_int` (`S` is the subspace in
+    this model) and CT-14's `p_S` is written `p_int`. Declared here:
+    `S_int = 1` is the alarm `{τ_Λ ≤ T}`, so that `p_int` is `P(τ_Λ ≤ T)` of
+    (c). That a law responds to `S_int` stays the added hypothesis of
+    Model 4.7. This is a substitution, not a derivation: CT-14 values the
+    running outcome by one number `ν_run`, and
+    `EU(allow) = (1 − p_int)ν_run + p_int ν_sh` is the expected utility of
+    allowing here (with `ν_sh` a number, as in CT-14) only if
+    `E[ν_run 1_{S_int=0}] = (1 − p_int)E[ν_run]`, as
+    when `ν_run` does not depend on `χ`. When it does, it fails: with the
+    example below, `ϱ_d = 1`, `T = 4`, `ν_sh = 0`, and `ν_run = 1` if `χ = 1`
+    and `−1` if `χ = −1`, one has `p_int ≈ 0.335` and `E[ν_run] = 0.9`, so
+    CT-14's formula gives `0.598`, while `E[ν_run 1_{S_int=0}] ≈ 0.651`.
+    `DECLARED` (the bridge); the failure `PROVED` here · level 2 (an identity
+    and one example, recomputed by machine on 2026-12-13).
+  - Example. `p₀ = 0.95`, so `Λ₀ = ln 19 ≈ 2.944`; the look of the previous
+    bullet, `κ_F = 2`, `ζ = 4/5`, `c = 1/20`, with `m_b ≈ 0.742` and
+    `Λ_b ≈ 1.908`; the frontier level `Λ* = Λ_b`, taken only to have
+    numbers, so `d_b ≈ 1.036`. With `ϱ_d = 1`:
+    the alarm is false with probability `e^{−d_b} ≈ 0.355` (`T = ∞`),
+    `P(χ = 1 | alarm) = p* = (1 + m_b)/2 ≈ 0.871`, the delay has mean
+    `2d_b ≈ 2.07`, and for `T = 2` the alarm comes with probability `0.701`
+    if `χ = −1` and `0.249` if `χ = 1`. For `h = 0.95`,
+    `IG⁻¹(0.95; d_b) ≈ 7.295`: at `T = 4` the channel needs `ϱ_d ≥ 1.824`,
+    that is `(y₊ − y₋)T^{1/2} ≥ 2.701σ_o`. For `c = 1/100` instead,
+    `m_b ≈ 0.910 > 0.9`: the level `Λ_b` is above `Λ₀` (`d_b < 0`), so
+    looking already pays at the start, with no alarm needed.
+
+  `ϱ_d`, `T`, `Λ*`, `h`, `ζ` and `c` carry no unit, and no time scale is
+  declared for `t` (U-01; Definition 1.2, UNITS). The detector is a number-
+  and-law of the declared model; nothing here says that any person, organism
+  or system has such a detector, a level or a signal, or which. `DECLARED`.
 - Scope: the finer information adds no action. Acquiring and using it has
   its own declared cost, so the gross gains above are not net gains. With
   `B` constant (with or without a fixed subspace or a menu), a known
@@ -1595,7 +2624,7 @@ EG-10.a1 and EG-10.c1 have no GTPA object (`UNMAPPED_TO_GTPA`); EG-05.c
 ## Part H. The human sector
 
 ```text
-part      = Part H of GTPA v2.2.1, the human sector, as GTPA v2.1
+part      = Part H of GTPA v2.4, the human sector, as GTPA v2.1
             published it: drafted 2026-10-05, Result H.14 added
             2026-10-06; the UTHA v1.0 pin (H.0.1) and the answers to
             EG-06.b and EG-07.c (§H.5) adopted by the theory lead on
@@ -1604,15 +2633,33 @@ part      = Part H of GTPA v2.2.1, the human sector, as GTPA v2.1
             Part H of GTPA (added in v2.1); in v2.2.1 Result H.4's row on
             Model 4.5 adds its noisy case and the effort bound of its
             declared well (two citations, AB-5 (b), (d)), and annex row
-            H-26 its noisy case; no result changed in its hypotheses,
-            conclusion or level
+            H-26 its noisy case. In v2.3 it gains a sentence in Model H.9
+            (ML-7 (b)), a paragraph after Result H.7 (FA-3) and one after
+            Result H.11 (the third rule); Result H.4 gains a row for
+            Definition 2.10 and Result 2.11, and its rows on Result 2.7
+            and Model 4.5 cite the core's level 1; the policy row of Σ_H
+            and Model H.5 name the myopic rule; §H.0 and the instances
+            given for Conjecture H.13 and in Result H.14 write Model
+            4.7's `k` as `βτ_m/λ_effort`, the same number; after Σ_H the
+            count of `OPEN` rows is corrected from four to five. No result
+            changed in its hypotheses, conclusion or level; Result H.4's
+            rows cite the core's level 1 without restating. In v2.4 it
+            gains, after Result H.7 (after the paragraph "A brake or a low
+            authority"), a named paragraph, "A brake that is too long"
+            (CX-3 and CX-4), which is not a numbered statement; one
+            sentence of §H.0 is reworded to hold the family CX-, and the
+            Notation and the Sources read gain their entries; no result
+            changed in its hypotheses, conclusion or level
 source    = UTHA v1.0, the public edition pinned in H.0.1; every UTHA
             locator here is a page of that PDF
 base      = the core above (§0–§5), its proofs (B-, CT-, CO-) and the
             errata annex; results of the author's adjudicated research
             notes (revisable, not part of this text) are cited by their
-            IDs (MEM-, ACT-, CONS-, LA-, and AB- of the note behind
-            Model 4.5)
+            IDs (MEM-, ACT-, CONS-, LA-, AB- of the note behind Model 4.5,
+            ML- of the note behind Model 4.10's Reserve and inflow and
+            Feedback inflow, FA- of the note behind the paragraph
+            after Result H.7, and CX- of the note behind the paragraph
+            that follows it)
 scope     = definitions, declared models and results with proofs for one
             class of declared models, the human sector; nothing about any
             actual person; the empirical evidence for reading any person
@@ -1621,12 +2668,20 @@ claims    = NONE. Nothing here is a ledger claim; admitted C-IDs are cited
             read only; GTPA-C0126 stays HOLD with zero evidence
 ceiling   = FORMAL_LOCAL_CONDITIONAL / NONPROBATIVE
 checks    = levels as in §0.2 and §H.0; what was recomputed and read is
-            in the header ("How it was checked"); no Lean and no
-            cross-provider check for Part H
+            in the header ("How it was checked"); no Lean check of Part
+            H's own results and no cross-provider check for Part H;
+            the v2.4 paragraph passed four gates (own text, an independent
+            read of the delta, a notation pass, an adjudication result by
+            result: 14 of 14 admitted on 2026-12-13, none raised or
+            lowered), its results at level 2, the independence of the
+            alarm from the brake DECLARED
 physics   = CLOSED     MATH<->GTPA = UNBOUND
 producer  = Claude (Anthropic), workflow writing agent, from a mapper's
             inventory of the 68 statements of UTHA v1.0; Result H.14 by a
-            Claude workflow producer for the theory lead
+            Claude workflow producer for the theory lead; the v2.3
+            additions by Claude workflow agents for the theory lead,
+            and the v2.4 paragraph by Claude workflow agents for the
+            theory lead
 ```
 
 Part H says what GTPA v2 can state, under written hypotheses, about the
@@ -1658,17 +2713,21 @@ independent AI context, and, by GTPA v2's convention, a cited textbook fact;
 (4) written only. Part H numbers its statements in one sequence (Definition
 H.1, Result H.4, Model H.5, ...). H-nn is a row of Annex H-A. The IDs of
 GTPA v2 (Definition 2.1, Model 4.7, ...), of its block files (U-, B-, CT-,
-CO-, D-) and of the notes (MEM-, ACT-, CONS-, LA-, and AB- of the note
-behind Model 4.5) are as there. A UTHA
-locator (UTHA §x, p.N) says where a statement comes from; it is never
-support.
+CO-, D-) and of the notes (MEM-, ACT-, CONS-, LA-, AB- of the note behind
+Model 4.5, ML- of the note behind Model 4.10's Reserve and inflow and Feedback
+inflow, FA- of the note behind the paragraph after Result H.7, and CX- of the
+note behind the paragraph "A brake that is too long" that follows it) are as
+there. A UTHA locator (UTHA §x, p.N) says where a statement comes from; it is
+never support.
 
 Notation. GTPA v2 §0.3 is used unchanged, with CT-12's local symbols for
 Model 4.7: the territory state `x ∈ R`, the lens gain `s > 0`
 (`Π_s(x) = sx`), the constitution weight `θ > 0`, the authority `r := sθ`,
-`E_model := ½θ²s²x² = ½r²x²`, `E_base := ½x²` and `k := β/λ_effort`. Part H
-adds local symbols: the plasticity rates `γ_s, γ_θ ≥ 0` (CT-12's `γ` is the
-case `γ_s = γ_θ`), the territory's noise amplitude `σ > 0`, the time change
+`E_model := ½θ²s²x² = ½r²x²`, `E_base := ½x²` and `k := βτ_m/λ_effort`, with
+Model 4.7's time `τ_m` equal to one time unit, so `k = β/λ_effort` as a number
+(GTPA v2.3, Definition 2.10). Part H adds local symbols: the plasticity rates
+`γ_s, γ_θ ≥ 0` (CT-12's `γ` is the case `γ_s = γ_θ`), the territory's noise
+amplitude `σ > 0`, the time change
 `τ(t) := ∫_0^t x²`; in Model H.10, the switching rate `ν`, the mode rates
 `a₋ < a₊`, the closed-loop rates `ρ± := kr² − a±`, the long-run cost `𝒥` and
 the class `𝒜` of plasticity laws; in Definition H.3, the time-unit factor
@@ -1684,6 +2743,13 @@ with the fixed gain `g*`, the first-order coefficient `D_φ` (`D_z` for
 `φ(z) = z`), the fixed loop `(x°, z°)` run on the same noise and
 `ξ := x − x°`, a positive eigenvector `ω = (ω₊, ω₋)` (Perron–Frobenius),
 and `S₁`, `S₂` and the other quantities named in its proof.
+In the paragraph "A brake that is too long": the slice `𝒞`, the
+geometric-mean rate `γ̄` and its bound `γ̄_crit`, the critical authority
+`r_crit`, the recovery set `ℛ` and its function `ϖ`, the roots `r_±`,
+`r_rec`, `r_cut`, the values `r_T` and `ϖ_T` at the release, the safe length
+`T_rec`, the time `t_crit`, the law `Ξ` of the alarm time, the harm level
+`p_harm` with `t_{p_harm}` and `T_{p_harm}`; `τ_brake` and `τ*` are those of
+Result H.7, `c` and `ℓ` those of Definition H.3, and `d`, `d_b`, `ϱ_d`, `p₀`, `IG` and `τ_Λ` those of Model 4.11, Detector.
 `Σ_H` is the name of the
 sector's signature (Definition H.3), not a matrix: GTPA v2's `Σ` stays the
 noise matrix, and `λ` without a subscript is not used.
@@ -1800,18 +2866,18 @@ form of Definition 1.2.
 | state/domain | Model H.5: `x ∈ R`, `(s, θ) ∈ (0, ∞)²` | `DECLARED` |
 | dynamics | Model H.5 (Model 4.7 with a moving territory, noise, a brake and a raising law) and Model H.10 | `DECLARED`; Results H.6–H.8, H.11, H.14 `PROVED` · 2 |
 | model/error signal | `E_model` (the perceived error) and `E_base` (the territory's error) | `DECLARED` |
-| policy/action/ablation | the myopic action `u = −kθ²s²x`; the ablation `u ≡ 0` recovers the base exactly (Definition 2.1; Result 3.2 (a)); the brake of Model H.5 is that ablation on an interval | `DECLARED`; `PROVED` in B-10 · 2 |
+| policy/action/ablation | the myopic rule of Definition 2.10, `u = −kθ²s²x`, in every model of Part H with an action (Models H.5, H.10); it is the control law of Result 2.5 only for the demand of Result 2.11 (a), built from it, and with the demand that gives both the same linear term it takes the gradient step where the control law takes the Newton step (Result 2.11 (b)); the ablation `u ≡ 0` recovers the base exactly (Definition 2.1; Result 3.2 (a)); the brake of Model H.5 is that ablation on an interval | `DECLARED`; `PROVED` in B-10 · 2; Result 2.11 (a), (b) `PROVED` · 2 |
 | D_E/Γ | `Γ_T` (Definition 3.1) with an observable of the territory fixed in advance; Part H compares agents by `E_base` and effort, never by `E_model` alone (the reading note after Result 2.5) | `DECLARED` |
-| equivalences and falsifiers | equivalences: a change of time unit, which maps `(a, k, γ_s, γ_θ)` to `(a, k, γ_s, γ_θ)/c`, and a linear recoding `x' = ℓx`, `s' = s/ℓ`, which maps `(k, γ_s, γ_θ)` to `(kℓ², γ_s/ℓ², γ_θ)`; both keep `kr²/a` and `E_model`, so the verdicts of Results H.6–H.8 do not change. Falsifiers: a verdict that changes under an allowed equivalence (C0111); inside the models, one witness decides the clash of Conjectures H.12 and H.13, and Result H.14 gives it (H.12 false, H.13 holds) | `DECLARED`; the two maps `PROVED` here · 2 |
+| equivalences and falsifiers | equivalences: a change of time unit, which maps `(a, k, γ_s, γ_θ)` to `(a, k, γ_s, γ_θ)/c` (and Model 4.7's time `τ_m` to `cτ_m`, as a change that keeps the running cost up to a constant factor does, Model 4.7), and a linear recoding `x' = ℓx`, `s' = s/ℓ`, which maps `(k, γ_s, γ_θ)` to `(kℓ², γ_s/ℓ², γ_θ)`; both keep `kr²/a` and `E_model`, so the verdicts of Results H.6–H.8 do not change. Falsifiers: a verdict that changes under an allowed equivalence (C0111); inside the models, one witness decides the clash of Conjectures H.12 and H.13, and Result H.14 gives it (H.12 false, H.13 holds) | `DECLARED`; the two maps `PROVED` here · 2 |
 | independent explanandum | none yet: every result of Part H is a core result on a declared model, read under Definition H.2 (GTPA-ZO-12) | `OPEN` |
 | non-reduction | none shown: without a witness of non-reduction (Result H.14 decides the clash, but it is a core result on a declared model), Part H is the core plus a reading (GTPA-ZO-12) | `OPEN` |
 
-Σ_H is written out, so the sector has a type. It is not admitted. Four rows
-are `OPEN` (referent, the observation channel to a person, independent
-explanandum, non-reduction), and the empirical bridge that C0111 requires
-before any real application is absent (C0126). Part H can fail in three
-named ways. (1) As a specialization: a verdict of Results H.6–H.8 changes
-under an allowed equivalence. (2) As a sector: no independent explanandum is
+Σ_H is written out, so the sector has a type. It is not admitted. Five rows
+are `OPEN` (a person's boundary, referent, the observation channel to a
+person, independent explanandum, non-reduction), and the empirical bridge that
+C0111 requires before any real application is absent (C0126). Part H can fail
+in three named ways. (1) As a specialization: a verdict of Results H.6–H.8
+changes under an allowed equivalence. (2) As a sector: no independent explanandum is
 found, so Part H reduces to the core plus a reading. GTPA-ZO-12 then says
 there is no human sector, only human readings, and every result of Part H
 stays, as a worked model of the core. (3) As an application: a reading of a
@@ -1828,10 +2894,11 @@ stay separate in the notes and are not part of Part H.
 | Statement | What it gives, inside its model | Status · level |
 |---|---|---|
 | Definition 2.1, Result 3.2 (a) | at `η = 0` the base is recovered exactly: UTHA's Mode I with `u = 0`, and the brake of Model H.5, are this ablation | `DECLARED`; `PROVED` in B-10 · 2 |
-| Definition 2.4, Results 2.5, 2.6 | one control law `u* = Z⁻¹BᵀG_regF_req`, with `Z ⪰ λ_effort I` never singular; the SVD computes `Z⁻¹` (UTHA §6.1.1, §6.2.1, Mode II) | `PROVED` in CO-01, CT-05 · 2 |
-| Result 2.7 | holding a point costs exactly at the points that are not critical points of `J` | `PROVED` in CT-01 · 2 |
+| Definition 2.4, Results 2.5, 2.6 | the control law `u* = Z⁻¹BᵀG_regF_req`, with `Z ⪰ λ_effort I` never singular; the SVD computes `Z⁻¹` (UTHA §6.1.1, §6.2.1, Mode II) | `PROVED` in CO-01, CT-05 · 2 |
+| Definition 2.10, Result 2.11 | the myopic rule, the action of the models below, is the control law only for a demand built from it; with the demand that gives both rules the same linear term, it takes the gradient step where the control law takes the Newton step, and with `G_reg = βτ_m` (`= β` with `τ_m` one unit) CT-12 and CT-13 hold for the control law with `k/(1 + k)` | `DECLARED`; `PROVED` in GTPA v2, Result 2.11 · 2 |
+| Result 2.7 | holding a point costs exactly at the points that are not critical points of `J` | `PROVED` in CT-01 · 2; level 1 (Lean, since GTPA v2.3) |
 | Model 4.4 | a move with zero rate at both ends: no interval of zero action under quadratic effort; push, zero, reverse under an L1 cost with a cap (UTHA §6.1.2's "pause") | `PROVED` in CT-06, CT-07 · 2 |
-| Model 4.5 | added potentials (identity, social) are declared; a gradient field has no curl; without noise, leaving a well needs added control (CT-08 (b); on the declared well of Model 4.5, at effort at least `4λ_effort ΔJ`, AB-5 (d)); with noise, the first-order base leaves the declared well of Model 4.5 without control, with `ε ln E[τ_D] → ΔJ` as `ε → 0` | `PROVED` in CT-08 · 2; Poincaré lemma `STANDARD_FACT` · 3; AB-5 (d) `PROVED` in the note · 2; AB-5 (b) `PROVED` in the note · 3 |
+| Model 4.5 | added potentials (identity, social) are declared; a gradient field has no curl; without noise, leaving a well needs added control (CT-08 (b); on the declared well of Model 4.5, at effort at least `4λ_effort ΔJ`, AB-5 (d)); with noise, the first-order base leaves the declared well of Model 4.5 without control, with `ε ln E[τ_D] → ΔJ` as `ε → 0` | `PROVED` in CT-08 · 2; Poincaré lemma `STANDARD_FACT` · 3; AB-5 (d) `PROVED` in the note · 2, its bound for `C¹` paths · 1 (Lean, since GTPA v2.3); AB-5 (b) `PROVED` in the note · 3 |
 | Model 4.6 | full coherence reaches one ray and has a blind spot; the maximizers of Eff·Res lie below full coherence under a sufficient condition (UTHA §13.5) | `PROVED` in CT-09–CT-11, CO-10, CO-11 · 2 |
 | Model 4.7 | Class A: collapse from one open set of starts, recovery from another; Class B: coupling, not stability or corrigibility | `PROVED` in CT-12, CT-13 · 2 |
 | Model 4.9 | the optional Ricci flow of a model metric; it can end in finite time (UTHA §9.3, §10.1.2) | `PROVED` in CO-03–CO-06 · 2; CO-02 (c) `STANDARD_FACT` · 3 |
@@ -1844,7 +2911,8 @@ stay separate in the notes and are not part of Part H.
 
 **Model H.5 (Class A and Class B, read in the human sector).** Declared
 model: Model 4.7 (CT-12, CT-13) with four declared extensions. The action is
-Model 4.7's myopic action `u = −kθ²s²x = −kr²x`. The minimization that gives
+Model 4.7's myopic action, the myopic rule of Definition 2.10,
+`u = −kθ²s²x = −kr²x`. The minimization that gives
 it does not involve the territory's rate, so it stays the same when the rate
 varies (recomputed symbolically).
 
@@ -1955,6 +3023,219 @@ Checks: the closed form of `r(τ)`, the time change (the two arms give the
 same `θ` at the same `τ`, to `5·10⁻⁸`), the strict inequalities of (b), the
 witness and (e) were recomputed numerically.
 
+**A brake or a low authority** (added in v2.3 from the research note
+`notas/reflexiones/forma-de-la-mejor-accion.md`, FA-3, whose ID is cited;
+adjudicated result by result on 2026-11-08). In Model H.5 without noise,
+with `a > 0` constant and the descent law (ii), compare two arms, each from
+its own start `x_0 ≠ 0`, `s_0, θ_0 > 0`, with `r_0 := s_0θ_0`: a brake (iii)
+on `[0, T]` in the first, which gives the action `0` there; a low `r_0` in
+the second, which gives an action with a small gain, `u = −kr²x` with
+`kr(t)² ≤ kr_0²` at all times (Result H.6 (a)). The action alone does not
+tell them apart; the release does. After the brake the gain `kr(T)²` comes
+back strictly below the first arm's `kr_0²`, because on `[0, T]`
+`x = x_0e^{at} ≠ 0`, so `ṙ < 0` (Result H.6 (a)), and strictly below the gain
+at `T` without the brake (Result H.7 (b)). The action at the release,
+`−kr(T)²x(T)`, can still be larger in size than at the start, because the
+brake let `|x|` grow. With a low authority there is nothing to release.
+Inside the model the ratio `E_model/E_base = r²` also separates them at the
+start: with a low authority it is `r_0²`, small, and it never grows (Result
+H.6 (a)); `E_model` alone does not, since each arm has its own `x_0`. How
+either would be measured from outside is not in the model. `PROVED` here (from
+Results H.6 (a), H.7 (b) and the law (ii)) · level 4 for this step (the
+results it uses are at level 2); that the action at the release can be larger,
+by the illustration · level 2 (FA-3; recomputed by machine on 2026-10-28).
+
+Illustration: `a = k = 1`, `γ_s = γ_θ = 1`, `s_0 = θ_0 = 1.2^{1/2}` (so
+`r_0 = 1.2`) and `x_0 = 0.3`. With a brake of length `1`, the gain goes from
+`1.44` at the start to `0.50` at the release (`1.06` at `T = 1` without the
+brake, computed on 2026-11-08, not in the note); with a brake of length `½`,
+the action at the release has size `0.507`, against `0.432` at the start.
+With a low authority, `r_0 = 0.2` and
+the same law, the gain never exceeds `0.04`. Brake, authority and gain are
+objects of the declared model; nothing here says that any person brakes or
+has a low authority, or which. `DECLARED`.
+
+A brake that is too long (added in v2.4 from the research note
+`notas/reflexiones/conexiones-de-lo-declarado.md`, CX-3 and CX-4, whose IDs
+are cited; adjudicated result by result on 2026-12-13). Model H.5 without
+noise, Class A, one coordinate, with constants `a > 0` and `k`,
+`γ_s, γ_θ > 0`, the descent law (ii) and the brake (iii) once, of a fixed
+length `T`, from a
+start `x_0 ≠ 0` on the slice `𝒞 := γ_θs_0² − γ_sθ_0² = 0` (the slice
+is preserved by the descent law (ii), and `γ_s = γ_θ` with `s_0 = θ_0` is on
+it). Write `γ̄ := (γ_sγ_θ)^{1/2}`, `r_crit := (a/k)^{1/2}` (so `kr² < a` is
+`r < r_crit`), and, for `r > 0`,
+
+    ϖ(x, r) := (r − r_crit)²/r − γ̄x²/k ,
+    ℛ := {(x, r) : r > r_crit, ϖ(x, r) ≥ 0} .
+
+On the slice `ṙ = −2γ̄r²x²` (by (ii), since `γ_sθ² = γ̄r`). The set `ℛ` is
+the exact recovery set on the slice; that of CT-12 (c) with `s_0 = θ_0` lies
+inside it (see (b)). "Recovers" means `x(t) → 0`; at the edge of `ℛ` it is
+algebraic, not exponential. Everything
+below is for this model, with these conditions: no noise, `a > 0`, one
+coordinate, `𝒞 = 0`, a single fixed brake, and a start in `ℛ` (where a result
+says otherwise it says so). `DECLARED`.
+
+- (a) Two invariants. Along the myopic action, `ϖ` is constant. Along the
+  brake, `r − ϖ` is constant. Hence the number `r_rec := r_0 − ϖ_0`, from a
+  start `(x_0, r_0)` in `ℛ`, satisfies `r_rec > r_crit`, because
+  `r − r_crit − ϖ = (r − r_crit)r_crit/r + γ̄x²/k > 0` for `r > r_crit`.
+  Proof: under the action `ẋ = (a − kr²)x`, so `ϖ̇ = ∂_rϖ ṙ + ∂_xϖ ẋ =
+  −2γ̄x²(r² − r_crit²) − 2γ̄x²(a − kr²)/k = 0`. Under the brake `ẋ = ax`, so
+  `ϖ̇ = −2γ̄x²(r² − r_crit²) − 2γ̄ax²/k = ṙ`. `PROVED` here · level 2
+  (CX-3 P1, P2; the two derivatives and the identity recomputed
+  symbolically on 2026-12-13).
+- (b) Without a brake. Let `r_± := r_crit + ϖ/2 ± (ϖr_crit + ϖ²/4)^{1/2}`
+  for `ϖ ≥ 0`, the roots of `(r − r_crit)² = ϖr`; `r_+r_− = r_crit²`, and
+  `γ̄x²r = k(r − r_+)(r − r_−)`. On the slice, `x(t) → 0` if and only if the
+  start is in `ℛ`. In `ℛ` with `ϖ > 0`, `r` decreases to `r_+ > r_crit`
+  and `|x|` decays exponentially at the rate `kr_+² − a > 0`. With `ϖ = 0`,
+  `r → r_crit` and `|x|` decays like `1/t`:
+  `t|x(t)| → (2kr_crit)^{-1}(k/(γ̄r_crit))^{1/2}`. Outside `ℛ`,
+  `r → 0` and `|x| → ∞`. The recovery set of CT-12 (c) with `s_0 = θ_0` is
+  inside the interior of `ℛ`. Proof: by (a), `r` is the solution of
+  `ṙ = −2kr(r − r_+)(r − r_−)`, a one-dimensional autonomous equation, which
+  decreases while `x ≠ 0`, and `x²` is given by `r`. In `ℛ` with `ϖ > 0`,
+  `r_− < r_crit < r_+ ≤ r`, so `r ↓ r_+`, where `x = 0`;
+  near it `ẋ = (a − kr²)x` with `kr_+² > a`. With `ϖ = 0` both roots are
+  `r_crit` and `ṙ = −2kr(r − r_crit)²`. With `ϖ < 0`, or `ϖ ≥ 0` and
+  `r ≤ r_−`, `r` falls to `0` and `γ̄x²r → kr_crit²`. For the last claim, the
+  recovery condition of CT-12 (c) with `s_0 = θ_0` is `r_0 > √2r_crit` and
+  `γ̄x_0²r_0 < a ln(r_0/(√2r_crit))`; with `y := r_0/r_crit` it gives
+  `γ̄x_0²/k < (r_0 − r_crit)²/r_0` because
+  `ln(y/√2) < (y − 1)²` on `[√2, ∞)`. `PROVED` here · level 2 (CX-3 P1-P4;
+  recomputed on the full system `(x, s, θ)` by machine on 2026-12-13).
+- (c) The safe brake. Put `τ_brake(T) := x_0²(e^{2aT} − 1)/(2a)`, as in
+  Result H.7, and `r_T := r_brake(T)`, `ϖ_T := ϖ(x_brake(T), r_T)`, the
+  values at the release. From a start in `ℛ`, the agent recovers after a
+  brake of length `T` if and only if `r_T ≥ r_rec`, where
+  `1/r_T = 1/r_0 + 2γ̄τ_brake(T)`; that is, if and only if
+  `T ≤ T_rec`, with
+
+      T_rec := (1/2a) ln(1 + aϖ_0/(γ̄x_0²r_0(r_0 − ϖ_0))) .
+
+  `T_rec` is `0` on the edge `ϖ_0 = 0` of `ℛ` and `T_rec < T*`, where `T*` is
+  the `T*` of the proof of Result H.7 (c), the first `T` with
+  `kr_brake(T)² ≤ a`, strictly. At `T = T_rec` the release is on the
+  edge of `ℛ` (`ϖ = 0`), so `x → 0` algebraically, as in (b); for
+  `T > T_rec` the release is outside `ℛ` and `|x| → ∞`. From a start
+  outside `ℛ` no brake helps. Proof: by (a), at the release `r_T − ϖ_T =
+  r_rec`, so `ϖ_T ≥ 0` if and only if `r_T ≥ r_rec`, and then `r_T > r_crit`;
+  (b) classifies the release. `1/r_T ≤ 1/r_rec` is the formula, since
+  `1/r_rec − 1/r_0 = ϖ_0/(r_0(r_0 − ϖ_0))`. `T*` is the first `T` with
+  `r_T = r_crit` (that is, `kr_T² = a`), and `r_rec > r_crit`. `PROVED`
+  here · level 2 (CX-3 P3, P4, the closed form `T_rec`; recomputed by
+  machine on 2026-12-13: on the full system, a brake of `0.97T_rec`
+  recovers and one of `1.03T_rec` collapses in 120 of 120 starts).
+- (d) Along the trajectory. Let a brake start at time `t` of the unbraked
+  motion, with `ϖ_0 > 0`, `r = r(t)`. Then
+
+      T_rec(t) = (1/2a) ln(1 + aϖ_0/(k(r − ϖ_0)(r − r_+)(r − r_−))) ,
+
+  which is continuous and strictly increasing in `t`, with
+  `T_rec(t) = ((kr_+² − a)/a)t + O(1)` as `t → ∞`. For a length `T` put
+  `t_crit(T) := inf{t ≥ 0 : T_rec(t) ≥ T}`: it is `0` if `T ≤ T_rec(0)`, and
+  otherwise `t_crit(T) = t(r_cut(T))`, where `r_cut(T)` is the only root in
+  `(r_+, ∞)` of `k(r − ϖ_0)(r − r_+)(r − r_−) = aϖ_0/(e^{2aT} − 1)`; it lies
+  in `(r_+, r_0)`; and
+
+      t(r) = (1/2k)[ ln(r_0/r)/(r_+r_−)
+                     + ln((r_0 − r_+)/(r − r_+))/(r_+(r_+ − r_−))
+                     + ln((r_0 − r_−)/(r − r_−))/(r_−(r_− − r_+)) ] .
+
+  So a brake of length `T` begun at `t` is safe if and only if
+  `t ≥ t_crit(T)`. With `ϖ_0 = 0`, `T_rec ≡ 0`. Proof: by (b),
+  `γ̄x²r = k(r − r_+)(r − r_−)`, so (c) gives the formula; `r` decreases
+  strictly to `r_+` and each factor `r − ϖ_0`, `r − r_+`, `r − r_−` is
+  positive and decreasing; `r_+ > ϖ_0`, since
+  `r_+ − ϖ_0 = r_crit − ϖ_0/2 + (ϖ_0r_crit + ϖ_0²/4)^{1/2} > r_crit`, so on
+  `(r_+, ∞)` the left side of the cubic is a product of three positive
+  increasing factors, from `0` to `∞`, and its root there is unique; the
+  asymptotic rate is `2(kr_+² − a)` for
+  `ln(1/(r − r_+))`, since `kr_+(r_+ − r_−) = kr_+² − a`; `t(r)` is the
+  integral of `dr/ṙ` by partial fractions. `PROVED` here · level 2 (the
+  monotonicity that CX-3 P6 assumes; recomputed on the full system, the
+  cubic form against the direct one, the asymptotic slope and `t_crit`
+  against a bisection on the equations).
+- (e) With the detector. With `ϖ_0 > 0`, let a detector as in Model 4.11,
+  Detector, with no
+  horizon (`T = ∞` there; the `T` of this paragraph is the brake's) raise an
+  alarm at `τ_Λ`, and let the brake start at the alarm and run for `T`. Write
+  `Ξ(t) := P(τ_Λ ≤ t) = ((1 − p₀) + p₀e^{−d})IG(ϱ_dt; d)`
+  (Detector (c)). Declared: the alarm time is independent of `T`, and its law
+  does not depend on the state of the motion (without noise the state is a
+  function of `t`, so only that `Ξ` does not change with `T` is used).
+  `DECLARED`. Then the agent is harmed (does not recover) if and only if
+  `τ_Λ < t_crit(T)`, so
+
+      P(harm) = Ξ(t_crit(T)) ,
+
+  `Ξ` is continuous and strictly increasing, `Ξ(0) = 0` and
+  `Ξ(∞) = (1 − p₀) + p₀e^{−d} < 1`; `Ξ(t)` falls strictly with `d` for
+  every `t > 0` (Detector (e)); so `P(harm)` falls strictly with `d` if
+  `T > T_rec(0)` (then `t_crit(T) > 0`, and it does not depend on `d`), and it
+  is `0` for every `d` if `T ≤ T_rec(0)`. For
+  `p_harm ∈ (0, 1)` put `t_{p_harm} := sup{t : Ξ(t) ≤ p_harm}` and
+  `T_{p_harm} := T_rec(t_{p_harm})`
+  (`+∞` when `p_harm ≥ Ξ(∞)`); then `P(harm) ≤ p_harm` if and only if
+  `T ≤ T_{p_harm}`. Proof: by (d), a brake begun at `τ_Λ` is harmful if and
+  only if `T > T_rec(τ_Λ)`, that is `τ_Λ < t_crit(T)`, and `Ξ` is the law of
+  `τ_Λ` (Detector (c)); the rest is monotonicity of `Ξ` and of `T_rec`.
+  `PROVED` here, given the declaration · level 2 (CX-3 P6, P7; recomputed
+  by machine on 2026-12-13, with a Monte Carlo on the channel and the
+  equations: the alarm and the harm agree in 138 of 138 cases).
+- (f) Reading `γ̄` from the record. On the slice, where `x ≠ 0` and an action
+  is taken, `r² = −u/(kx)`, and `1/r(t) = 1/r_0 + 2γ̄τ(t)` with
+  `τ(t) := ∫_0^t x²`, also through a brake. So `γ̄` is half the slope of
+  `1/r` against `τ`. In other units, `x' = ℓx`, `t' = ct` (Definition H.3)
+  and `k'` in place of `k`, the same reading gives `γ̄(k'/(ck))^{1/2}/ℓ²`,
+  which is `γ̄` when this factor is `1`. Off the slice (`𝒞 ≠ 0`) it is not
+  `γ̄`. Proof: by (ii) and the slice, `d(1/r)/dt = 2γ̄x²`; under the
+  recoding, `r' = r(k/(ck'))^{1/2}` and `τ' = cℓ²τ`. `PROVED` here · level 2
+  (CX-4 (A)-(C); recomputed
+  symbolically and on the equations on 2026-12-13). Only `γ̄` is read, with
+  the model's `k`; that the record cannot tell `γ_s` from `γ_θ` is not
+  claimed, and nor is that `γ̄` has a value.
+- (g) How `T_rec` moves with `γ̄`. With `x_0`, `r_0`, `a` and `k` fixed and
+  the start in `ℛ`, that is `γ̄ ∈ (0, γ̄_crit]` with
+  `γ̄_crit := k(r_0 − r_crit)²/(r_0x_0²)`, `T_rec` falls strictly with `γ̄`,
+  `T_rec → 0` as `γ̄ → γ̄_crit`, and `T*` falls strictly with `γ̄`; for
+  `γ̄ > γ̄_crit` the start is outside `ℛ` and no brake helps. Proof: the
+  argument of the logarithm in (c) is `aϖ_0/(γ̄x_0²r_0(r_0 − ϖ_0))`. Its
+  numerator `ϖ_0` is positive and decreasing in `γ̄`, since
+  `kϖ_0 = k(r_0 − r_crit)²/r_0 − γ̄x_0²`; its denominator is positive and
+  increasing, since `k(r_0 − ϖ_0) = 2(ak)^{1/2} − a/r_0 + γ̄x_0²` and
+  `2(ak)^{1/2} > a/r_0` for `r_0 > r_crit`. `T*` follows from
+  `2γ̄τ* = 1/r_crit − 1/r_0`. `PROVED` here · level 2 (CX-4 (D), (E);
+  recomputed symbolically and on the equations on 2026-12-13, for starts with
+  `γ_s ≠ γ_θ` too).
+
+Example (level 2). `a = k = γ̄ = 1`, `x_0 = 0.3`, `s_0 = θ_0`, `r_0 = 2√2`,
+the witness of Result H.7. Then `ϖ_0 ≈ 1.0920`, `r_rec ≈ 1.7364`,
+`T_rec ≈ 0.6221` and `T* ≈ 1.0510`. A brake of `T = 1` leaves
+`kr² ≈ 1.160 > a`, so the test of Result H.7 (c) is not yet met, and the
+agent collapses after it, since `T > T_rec`. A brake of `T = 0.6` recovers
+(`ϖ ≈ 0.042`). Along the unbraked motion, `r_+ ≈ 2.7250`, `r_− ≈ 0.3670` and
+`T_rec(t)` grows with the asymptotic slope `≈ 6.426`. With the detector of
+Model 4.11's example (`p₀ = 0.95`, `ϱ_d = 1`, `d = d_b ≈ 1.036`;
+`Ξ(∞) ≈ 0.387`): for `T = 1, 2, 3` the brake is harmful only if the alarm
+comes before `t_crit ≈ 0.066, 0.226, 0.382`, with
+`P(harm) ≈ 3.4·10⁻⁵, 0.0186, 0.0589`; for `T = 2` and `d = 0.25` it is
+`0.531`. For `p_harm = 0.05`, `T_{p_harm} ≈ 2.787`; for `p_harm = 0.20`,
+`T_{p_harm} ≈ 7.847`. With
+`γ̄ = 0.25, 0.5, 1, 2, 4`: `T_rec ≈ 1.239, 0.919, 0.622, 0.366, 0.169`,
+`T* ≈ 1.696, 1.366, 1.051, 0.762, 0.514`, and `γ̄_crit ≈ 13.13`. `DECLARED`
+(the numbers); `PROVED` · level 2 with their statements.
+
+This is a number-and-law of the declared model. It is not a guarantee of
+safety: Definition 10.3's "no safety guarantee is proved" stays, and (c) says
+only when the brake of Model H.5 (iii) is harmless in the model, with no
+noise and on the slice. With noise, none of these results is claimed; the
+case `σ > 0` is left open (see "What Part H does not say"). Nothing here says
+that any person, organism or system brakes, has a detector, or has a value
+of `γ̄`, `d` or `ϱ_d`, or which. `DECLARED`.
+
 **Result H.8 (A raising law: viable without noise, unsettled with it).**
 `PROVED` here · level 2; Barbalat's lemma and the martingale convergence
 used in (b) are `STANDARD_FACT` · 3. Model H.5 with the raising law (iv), `s`
@@ -2004,6 +3285,16 @@ carried: that `P_total` is "finite and strictly conserved", that the parts
 are "mutually exclusive modes" of an organism (physics is CLOSED; this is a
 claim about people), and the safety gate that moves the split (H-16).
 `DECLARED`; the identity recomputed symbolically · 2.
+
+When the three parts are the rates of Model 4.10's spending, so that this
+spending is `P_total` (with no unit or time scale, as there), whether the
+budget lasts depends on the split only through the total: moving spending
+from one part to another with the total fixed leaves Model 4.10's reserve
+`b` unchanged at every time (ML-7 (b), in
+`notas/reflexiones/motivacion-y-liquidez.md`). `PROVED` here (by Model 4.10,
+Reserve and inflow (g), the reserve depends on the spending only through its
+rate, here `P_total`, which the move leaves unchanged) · level 2 (recomputed
+symbolically by machine on 2026-10-14).
 
 ### H.4 The Class A clash: two rival conjectures
 
@@ -2106,6 +3397,16 @@ square and `𝒥_B(r_*) = ½Pσ²` were recomputed symbolically. A Monte Carlo
 time average for `a± = ±1`, `ν = 0.5`, `kr² = 2`, `σ = 1` gave `0.312`
 against the formula's `5/16 = 0.3125`.
 
+The fixed gain of (b) is a third rule of action, next to the two one-step
+rules of GTPA v2 (Result 2.11): it is the myopic rule at the one authority
+`r_*`, picked by the long-run cost of Model H.10 in a static territory with
+noise (`σ > 0`) and a known rate, and it reads that rate,
+`∂(kr_*²)/∂a = 1 + a(a² + β/λ_effort)^{−1/2} > 0`, while the myopic rule does
+not read the territory's rate (Model H.5) and neither does the control law
+for the demand of Result 2.11 (a). Class B at `r_*` is this rule. `PROVED`
+here (from (b) and Definition 2.10) · level 2 (recomputed symbolically by
+machine on 2026-11-08).
+
 **Conjecture H.12 (v1.2's side: plasticity does not pay).** `OPEN` until
 2026-10-06; now false: its negation is `PROVED` · 2 (Result H.14), and it
 fails at every instance and every `ν > 0`. In Model H.10, for every instance
@@ -2130,7 +3431,7 @@ stronger form H.13⁺.
 What decided between them. H.12 and H.13 are each other's negation, so
 exactly one holds, and one argument decides. Result H.14 is that argument.
 
-- For H.13: one instance (`a±, ν, σ, λ_effort, β`; `k = β/λ_effort`) and one
+- For H.13: one instance (`a±, ν, σ, λ_effort, β`; `k = βτ_m/λ_effort`) and one
   law in `𝒜` whose `𝒥` is shown, by proof, to lie below the explicit
   `inf_r 𝒥_B(r)` of Result H.11 (a). Result H.14 gives such a law for every
   instance and every `ν`, so also with `ν > ρ̄*` (H.13⁺).
@@ -2174,7 +3475,7 @@ of (4), which independent readers checked by hand; Itô's formula for the switch
 Yuan 2006, Ch. 1) and the fact that a finite measure is determined by its
 integrals of bounded Lipschitz functions (Billingsley 1999, Thm 1.2) are
 `STANDARD_FACT` · 3. Model H.10, with any instance
-(`a₋ < a₊`, `σ, λ_effort, β > 0`, `k = β/λ_effort`), any `ν > 0` and any
+(`a₋ < a₊`, `σ, λ_effort, β > 0`, `k = βτ_m/λ_effort`), any `ν > 0` and any
 start `x(0) = x_0`. Write `g := kr²` for the gain, so `u = −gx` and the
 running cost is `½(λ_effort g² + β)x²`.
 
@@ -2607,6 +3908,14 @@ Block B §6, Block C theorems §6, Block C objects §6 and the crosswalk's
 - S. Karlin, H. M. Taylor, *A Second Course in Stochastic Processes*,
   Academic Press, 1981 — ch. 15 ("Diffusion Processes"; the chapter title
   checked on 2026-10-13, the section not given).
+- A. Wald, "On cumulative sums of random variables", *Annals of
+  Mathematical Statistics* 15 (1944), 283–296 (doi:10.1214/aoms/1177731235;
+  its bibliographic record checked on 2026-11-08).
+- R. S. Chhikara, J. L. Folks, *The Inverse Gaussian Distribution: Theory,
+  Methodology, and Applications*, Marcel Dekker, 1989 — ch. 2–3 (ch. 3,
+  "Genesis", opens with "First Passage Time in a Wiener Process"; the
+  chapter and section titles from a bookseller's table of contents on
+  2026-11-08, not checked against the book; some catalogues give 1988).
 - N. Berglund, "Kramers' law: validity, derivations and generalisations",
   *Markov Processes and Related Fields* 19 (2013), 459–490
   (arXiv:1106.5799; its bibliographic record checked on 2026-10-13, and
@@ -2671,6 +3980,43 @@ what they say GTPA contains are those of the notes before the adjudication
 (their base is GTPA v2.1), and where this text states a result with other
 hypotheses, wording or level, this text governs.
 
+For the additions of v2.3 to Model 4.10 and Model H.9, adjudicated result by
+result by an independent AI context on 2026-11-02 (record:
+`gtpa-v2/draft-2.3/ADOPCION-ML.adjudicacion.md`) and read at research
+`ed4de016d452e978c609c5e9a791dabe50bcdf83`:
+`gtpa-v2/notas/reflexiones/motivacion-y-liquidez.md`, ML-1 to ML-7. It is
+deposited with the GTPA v2.3 record as a public copy in Spanish, in
+`RESEARCH-NOTES-v2.3.pdf` with the five above, unchanged, as the
+adjudication read it, at that commit, without its provenance line and its
+pointers to unpublished working files; its status lines, check levels and what
+it says GTPA contains are those of the note before the adjudication (its base
+is GTPA v2.2.1), and where this text states a result with other hypotheses,
+wording or level, this text governs. For the additions of v2.3 after
+Definition 2.4 and after Result 2.5 and to Model 4.4, adjudicated result by
+result by an independent AI context on 2026-11-08 (record:
+`gtpa-v2/draft-2.3/ADOPCION-FA.adjudicacion.md`) and read at research
+`b6136491bf4c79182b67f37acc5291366f49a88d`:
+`gtpa-v2/notas/reflexiones/forma-de-la-mejor-accion.md`, FA-1, FA-2 and FA-4.
+Their proofs are written in this text; the note is not deposited. For the
+addition of v2.3 to Model 4.5 (Threshold by accumulation), adjudicated result
+by result by an independent AI context on 2026-11-08 (record:
+`gtpa-v2/draft-2.3/ADOPCION-UA.adjudicacion.md`) and read at research
+`b6136491bf4c79182b67f37acc5291366f49a88d`:
+`gtpa-v2/notas/reflexiones/umbral-por-acumulacion.md`, UA-1 to UA-3. No result
+of that addition is `PROVED` in the note: its proofs are written here, and its
+textbook facts carry their references, so the note is not deposited.
+
+For the additions of v2.4 to Model 4.11 and Model 4.7 (a look, its
+threshold and a detector over time), adjudicated result by result by an
+independent AI context on 2026-12-13 (record:
+`gtpa-v2/draft-2.4/ADOPCION-DETECTOR.adjudicacion.md`) and read at research
+`d04195fe200d4328b11ce23f96eeb9a920220e11`:
+`gtpa-v2/notas/reflexiones/modo-manual-como-modo-meta.md`, MM-3 (b), (c) and
+MM-4 (d), and
+`gtpa-v2/notas/reflexiones/conexiones-de-lo-declarado.md`, CX-1. No result of
+those additions is `PROVED` in a note: their proofs are written here, and
+their textbook facts carry their references, so the notes are not deposited.
+
 Sources read for the core: research main `ff91d6f` (`ufd/UFD-NUCLEO.md`; the three block
 files; `gtpa-lab/THEORY-STATE.md`, N0–N3; `gtpa-lab/CLAIM-LEDGER.md` for
 GTPA-C0001, C0005, C0061, C0067, C0068, C0075, C0079, C0086 and C0107–C0136,
@@ -2694,4 +4040,16 @@ and the chapters named in Annex H-A), `legacy/UTHA.md` (blob `bafda475`),
 `.json`, `handoffs/gtpa-lab/2026-08-02-utha-reabsorption-proposal.md`,
 `ROADMAP.md` row 16); the public UTHA v1.0 (H.0.1); house
 `modulos/formacion/fuentes/GTPA-v1.2.txt` (blob `32787369`) for the v1.2
-locators.
+locators. For the sentence added in v2.3 to Model H.9:
+`gtpa-v2/notas/reflexiones/motivacion-y-liquidez.md`, ML-7 (b), read at
+research `ed4de016d452e978c609c5e9a791dabe50bcdf83`. For the paragraph added
+in v2.3 after Result H.7:
+`gtpa-v2/notas/reflexiones/forma-de-la-mejor-accion.md`, FA-3, read at
+research `b6136491bf4c79182b67f37acc5291366f49a88d`.
+For the paragraph "A brake that is too long" (v2.4), adjudicated result by
+result by an independent AI context on 2026-12-13 (record:
+`gtpa-v2/draft-2.4/ADOPCION-FRENO.adjudicacion.md`) and read at research
+`d04195fe200d4328b11ce23f96eeb9a920220e11`:
+`gtpa-v2/notas/reflexiones/conexiones-de-lo-declarado.md`, CX-3 and
+CX-4. No result of that paragraph is `PROVED` in a note: its proofs are
+written there, so the note is not deposited.

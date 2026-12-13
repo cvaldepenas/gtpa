@@ -5,9 +5,9 @@ authors:
   - family-names: "Valdepenas"
     given-names: "Cristobal"
     orcid: "https://orcid.org/0009-0001-4714-666X"
-doi: 10.5281/zenodo.23374852
-version: "2.2.1"
-date-released: "2026-10-14"
+doi: 10.5281/zenodo.25166635
+version: "2.4"
+date-released: "2026-12-13"
 repository-code: "https://github.com/cvaldepenas/gtpa"
 license: CC-BY-NC-SA-4.0
 keywords:
@@ -25,3 +25,5 @@ keywords:
   - formal verification
   - Lean
   - errata
+  - change detection
+  - sequential detection
